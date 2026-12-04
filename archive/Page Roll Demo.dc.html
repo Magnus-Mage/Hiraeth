@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="../support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  html { -webkit-font-smoothing: antialiased; }
+  body { margin: 0; font-family: 'Space Grotesk', system-ui, sans-serif; overflow: hidden; }
+  a { color: inherit; text-decoration: none; }
+</style>
+</helmet>
+
+<div data-stage style="position:fixed;inset:0;overflow:hidden;background:#000;perspective:1800px;">
+
+  <header style="position:fixed;top:0;left:0;right:0;z-index:80;display:flex;align-items:center;justify-content:space-between;padding:20px 30px;color:#fff;mix-blend-mode:difference;">
+    <span style="font-size:18px;font-weight:700;letter-spacing:-0.02em;">ROLL°</span>
+    <nav style="display:flex;align-items:center;gap:2px;font-family:'JetBrains Mono',monospace;font-size:13px;">
+      <sc-for list="{{ pages }}" as="p" hint-placeholder-count="4">
+        <a href="#" data-go="{{ p.i }}" style="padding:6px 8px;cursor:pointer;">{{ p.label }}<span style="opacity:.6;margin-left:14px;font-weight:700;">/</span></a>
+      </sc-for>
+    </nav>
+  </header>
+
+  <div data-hint style="position:fixed;bottom:24px;left:50%;transform:translateX(-50%);z-index:80;font-family:'JetBrains Mono',monospace;font-size:12px;color:#fff;mix-blend-mode:difference;opacity:.85;">scroll or click the nav — forward peels pages up and they stay tilted at ~60°, back drops them down</div>
+
+  <!-- pages (stacked; lower index sits on top and lifts away to reveal the next) -->
+  <sc-for list="{{ pages }}" as="p" hint-placeholder-count="4">
+    <section data-page="{{ p.i }}" style="position:absolute;inset:0;transform-origin:0% 100%;transition:transform 1.9s cubic-bezier(.68,0,.18,1), border-width .45s ease;will-change:transform;z-index:{{ p.z }};box-sizing:border-box;border:0 solid #fff;box-shadow:0 -40px 120px rgba(0,0,0,.55);background:{{ p.bg }};color:{{ p.fg }};">
+      <!-- decorative dotted lines -->
+      <div style="position:absolute;left:clamp(24px,7vw,120px);right:clamp(24px,7vw,120px);top:120px;border-top:2px dotted currentColor;opacity:.45;"></div>
+      <div style="position:absolute;left:clamp(24px,7vw,120px);top:120px;bottom:110px;border-left:2px dotted currentColor;opacity:.25;"></div>
+      <div style="position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:0 clamp(48px,9vw,150px);box-sizing:border-box;">
+        <span style="font-family:'JetBrains Mono',monospace;font-size:13px;opacity:.6;">/ 0{{ p.n }} — {{ p.tag }}</span>
+        <h1 style="margin:12px 0 0;font-size:clamp(56px,14vw,220px);font-weight:600;letter-spacing:-0.04em;line-height:.86;">{{ p.label }}</h1>
+        <p style="max-width:540px;margin:26px 0 0;font-size:clamp(16px,1.6vw,20px);line-height:1.4;opacity:.82;">{{ p.body }}</p>
+      </div>
+    </section>
+  </sc-for>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:1280,&quot;height&quot;:800}}">
+class Component extends DCLogic {
+  renderVals() {
+    const raw = [
+      { label: 'Home', tag: 'landing', bg: '#f4f3ef', fg: '#111010', body: 'The base of the stack. Clicking Work, About or Contact peels this page up and away — right corner first, tilting ~60° — and it stays lifted to reveal the page beneath.' },
+      { label: 'Work', tag: 'projects', bg: '#224193', fg: '#f4f3ef', body: 'This page was already sitting underneath. It appears as the page above lifts off. Clicking Home peels back down in reverse.' },
+      { label: 'About', tag: 'studio', bg: '#0D9394', fg: '#f4f3ef', body: 'Deeper in the stack. Going forward lifts the pages above it away; going back drops them down again.' },
+      { label: 'Contact', tag: 'reach out', bg: '#EB3D63', fg: '#f4f3ef', body: 'The bottom of the stack — hello@studio.example. Clicking Contact rolls forward to here; Home rolls all the way back.' },
+    ];
+    const pages = raw.map((p, i) => ({ ...p, i, n: i + 1, z: raw.length - i }));
+    return { pages };
+  }
+
+  componentDidMount() {
+    const pages = Array.from(document.querySelectorAll('[data-page]'));
+    const hint = document.querySelector('[data-hint]');
+    let idx = 0;
+    this._idx = 0;
+
+    const TRANS = 'transform 1.9s cubic-bezier(.68,0,.18,1), border-width .45s ease';
+    const lift = (p, prog) => { p.style.transform = 'translateY(' + (-125 * prog) + '%) rotate(' + (-32 * prog) + 'deg)'; };
+    const frame = (p, on) => { p.style.borderWidth = on ? '13px' : '0px'; };
+
+    const layout = (useTrans) => {
+      pages.forEach((p, i) => { p.style.transition = useTrans ? TRANS : 'none'; p.style.transitionDelay = '0s'; lift(p, i < idx ? 1 : 0); });
+    };
+    layout(false);
+
+    const step = 0.2;
+    let animating = false;
+    const settle = (ms) => { animating = true; clearTimeout(this._st); this._st = setTimeout(() => { animating = false; pages.forEach(p => frame(p, false)); }, ms); };
+
+    const go = (target) => {
+      if (target === idx || !pages[target]) return;
+      const fwd = target > idx, old = idx;
+      pages.forEach((p, i) => {
+        const moving = fwd ? (i >= old && i < target) : (i >= target && i < old);
+        p.style.transition = TRANS;
+        p.style.transitionDelay = (moving ? (fwd ? (i - old) : (old - 1 - i)) * step : 0) + 's';
+        if (moving) frame(p, true);
+        lift(p, i < target ? 1 : 0);
+      });
+      idx = target; this._idx = target;
+      if (hint) hint.textContent = fwd ? 'rolled forward → pages peel up in sequence and stay at ~60°' : '← rolled back → pages drop down in sequence';
+      settle(1900 + Math.abs(target - old) * step * 1000);
+    };
+
+    document.querySelectorAll('[data-go]').forEach(a => {
+      a.addEventListener('click', (e) => { e.preventDefault(); go(parseInt(a.getAttribute('data-go'), 10)); });
+    });
+
+    const THRESH = 620;
+    let accum = 0;
+    const stage = document.querySelector('[data-stage]');
+    const movingPage = () => accum >= 0 ? pages[idx] : pages[idx - 1];
+
+    stage.addEventListener('wheel', (e) => {
+      e.preventDefault();
+      if (animating) return;
+      let next = accum + e.deltaY;
+      if (next > 0 && idx >= pages.length - 1) next = 0;
+      if (next < 0 && idx <= 0) next = 0;
+      accum = Math.max(-THRESH, Math.min(THRESH, next));
+
+      if (accum !== 0) {
+        const p = movingPage();
+        p.style.transition = 'none'; p.style.transitionDelay = '0s'; frame(p, true);
+        lift(p, accum > 0 ? accum / THRESH : 1 - (-accum / THRESH));
+      }
+
+      if (accum >= THRESH && idx < pages.length - 1) { const p = pages[idx]; p.style.transition = TRANS; lift(p, 1); idx++; this._idx = idx; accum = 0; settle(1400); if (hint) hint.textContent = 'rolled forward →'; }
+      else if (accum <= -THRESH && idx > 0) { const p = pages[idx - 1]; p.style.transition = TRANS; lift(p, 0); idx--; this._idx = idx; accum = 0; settle(1400); if (hint) hint.textContent = '← rolled back'; }
+      else {
+        clearTimeout(this._snap);
+        this._snap = setTimeout(() => {
+          if (accum === 0 || animating) return;
+          const p = movingPage();
+          p.style.transition = TRANS;
+          lift(p, accum > 0 ? 0 : 1);
+          accum = 0; settle(1000);
+        }, 170);
+      }
+    }, { passive: false });
+  }
+}
+</script>
+</body>
+</html>

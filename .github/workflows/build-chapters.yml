@@ -1,0 +1,27 @@
+# Rebuilds chapters/chapters.js and components.js whenever chapters or components change,
+# so you can add a chapter straight from github.com without running anything locally.
+name: Build chapters
+on:
+  push:
+    paths:
+      - "chapters/**.md"
+      - "*.dc.html"
+      - "tools/build.py"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python3 tools/build.py
+      - name: Commit generated files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add chapters/chapters.js components.js
+          git diff --cached --quiet || (git commit -m "Rebuild chapters" && git push)

@@ -1,0 +1,926 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="../support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<script src="../image-slot.js"></script>
+<style>
+  html { -webkit-font-smoothing: antialiased; }
+  body { margin: 0; background: #f4f3ef; color: #111010; font-family: 'Space Grotesk', system-ui, sans-serif; }
+  ::selection { background: #111010; color: #f4f3ef; }
+  a { color: inherit; text-decoration: none; }
+  @keyframes blink { 0%, 55% { opacity: 1; } 56%, 100% { opacity: 0.25; } }
+</style>
+</helmet>
+
+<div style="position:relative;overflow-x:hidden;">
+
+  <!-- ============ NAV ============ -->
+  <header data-nav="" data-screen-label="Nav" style="position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:22px 32px;color:#f4f3ef;transition:color .4s ease, transform .55s cubic-bezier(.16,1,.3,1);text-shadow:0 1px 12px rgba(0,0,0,.18);">
+    <a href="#top" style="display:flex;flex-direction:column;line-height:1;">
+      <span style="font-size:15.2px;font-weight:700;letter-spacing:-0.02em;"><span data-brand="" style="display:inline-block;">STUDIO</span><span style="opacity:.5;">°</span></span>
+      <span data-subtitle="" style="font-family:'JetBrains Mono',monospace;font-size:8px;letter-spacing:.04em;opacity:.7;margin-top:4px;">London, England</span>
+    </a>
+    <nav style="display:flex;align-items:center;gap:2px;font-family:'JetBrains Mono',monospace;font-size:9.6px;">
+      <sc-for list="{{ navItems }}" as="item" hint-placeholder-count="7">
+        <a href="{{ item.href }}" data-nav-to="{{ item.to }}" class="navlink" style="padding:6px 4px;position:relative;transition:opacity .3s;">{{ item.label }}<span style="opacity:.65;margin:0 6px;font-weight:700;">/</span></a>
+      </sc-for>
+    </nav>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section id="top" data-dark="" data-nav-color="#f4f3ef" data-screen-label="Hero" style="position:relative;z-index:1;height:100vh;min-height:640px;overflow:hidden;background:#bfe3c8;">
+    <div style="position:absolute;inset:0;">
+      <video data-hero-video="" src="../assets/solarpunk-loop.mp4" autoplay="" muted="" loop="" playsinline="" preload="auto" style="width:100%;height:100%;object-fit:cover;display:block;opacity:0;"></video>
+    </div>
+    <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,14,13,.55) 0%,rgba(15,14,13,.15) 35%,rgba(15,14,13,.55) 100%);pointer-events:none;"></div>
+
+    <!-- intro curtain: two green halves that split open from a centre line -->
+    <div data-curtain-top="" style="position:absolute;left:0;right:0;top:0;height:50%;background:#bfe3c8;pointer-events:none;will-change:transform;"></div>
+    <div data-curtain-bot="" style="position:absolute;left:0;right:0;bottom:0;height:50%;background:#bfe3c8;pointer-events:none;will-change:transform;"></div>
+
+    <!-- fps counter: counts 00→24 over the intro, then leaves -->
+    <div data-fpswrap="" style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);color:#111010;font-family:'JetBrains Mono',monospace;font-size:clamp(28px,4.2vw,64px);display:flex;align-items:center;gap:.4em;pointer-events:none;white-space:nowrap;transition:opacity .35s ease;">
+      <span data-fps="" style="font-variant-numeric:tabular-nums;">00</span>
+      <span style="opacity:.4;">/</span>
+      <span>24 fps</span>
+      <span data-rec="" style="width:.42em;height:.42em;border-radius:50%;background:#ff3b30;display:inline-block;animation:blink 1.2s steps(1) infinite;margin-left:.2em;"></span>
+      <span style="opacity:.55;">REC</span>
+    </div>
+
+    <!-- big title bottom -->
+    <div style="position:absolute;left:0;right:0;bottom:0;padding:0 24px 26px;color:#f4f3ef;">
+      <div style="overflow:hidden;">
+        <h1 data-hero-title="" style="margin:0;font-size:clamp(42px,10.4vw,160px);font-weight:600;letter-spacing:-0.04em;line-height:.86;"><span data-hero-line="" style="display:block;">Moving pictures,</span><span data-hero-line="" style="display:block;">made by hand.</span></h1>
+      </div>
+      <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;margin-top:26px;font-family:'JetBrains Mono',monospace;font-size:12px;">
+        <span style="max-width:340px;opacity:.85;">A BAFTA-nominated animation studio crafting 2D, 3D, commercials, films &amp; games.</span>
+        <span style="opacity:.6;display:flex;align-items:center;gap:8px;">Scroll to explore <span data-scroll-arrow="" style="display:inline-block;">↓</span></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ HIGHLIGHTS ============ -->
+  <section data-no-sectionpeel="" data-nav-color="#224193" data-screen-label="Highlights" style="position: relative; z-index: 1; padding: 110px 24px 120px; background: #f4f3ef; overflow: hidden;">
+    <div style="display:flex;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;gap:24px;border-bottom:1px solid rgba(17,16,16,.14);padding-bottom:102px;">
+      <div>
+        <span data-reveal="" style="font-family:'JetBrains Mono',monospace;font-size:12px;opacity:.5;">/ About the studio</span>
+        <h2 data-clip="" style="margin:14px 0 0;font-size:clamp(44px,8vw,120px);font-weight:600;letter-spacing:-0.04em;line-height:.9;">Highlights</h2>
+      </div>
+      <div style="display:flex;gap:12px;font-family:'JetBrains Mono',monospace;font-size:13px;" data-reveal="">
+        <a href="#top" class="pill" style="border:1px solid rgba(17,16,16,.25);border-radius:999px;padding:11px 20px;transition:all .3s;">The Work [ 85 ]</a>
+        <a href="#top" class="pill" style="border:1px solid rgba(17,16,16,.25);border-radius:999px;padding:11px 20px;transition:all .3s;">The Studio</a>
+      </div>
+    </div>
+
+    <div data-hlgrid="" style="display:grid;margin-top:200px;margin-left:-24px;margin-right:-24px;">
+      <sc-for list="{{ projects }}" as="p" hint-placeholder-count="3">
+        <div data-hlreveal="" style="position:relative;margin-top:-100px;z-index:{{ $index }};">
+          <div aria-hidden="true" style="position:absolute;top:0;left:-45vw;right:-45vw;bottom:-60vh;background:#e6e4de;pointer-events:none;"></div>
+          <dc-import style="position:relative;z-index:1;" name="FramedMedia" header="true" title="{{ p.title }}" link="#top" tag="{{ p.index }} */* {{ p.tag }}" img="{{ p.img }}" slot="{{ p.slot }}" dims="{{ p.dims }}" cropdims="{{ p.cropdims }}" ratio="16:9" ar="16 / 8" hint-size="100%,560px"></dc-import>
+        </div>
+      </sc-for>
+    </div>
+  </section>
+
+  <!-- ============ MAKE YOUR MARK / STUDIO ============ -->
+  <section data-nav-color="#0D9394" data-screen-label="Studio" style="position:relative;z-index:1;padding:120px 24px;background:#f4f3ef;">
+    <div style="display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:start;">
+      <div>
+        <span data-reveal="" style="font-family:'JetBrains Mono',monospace;font-size:12px;opacity:.5;">/ Make your mark</span>
+        <h2 data-clip="" style="margin:14px 0 34px;font-size:clamp(40px,7vw,104px);font-weight:600;letter-spacing:-0.04em;line-height:.9;">The Studio</h2>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;">
+          <div data-fadeup="" data-delay="0" style="position:relative;"><dc-import name="FramedMedia" tag="Studio life" img="../assets/airship-cliffside.jpg" slot="studio-1" dims="1600 × 2000" cropdims="1280 × 1600" ratio="4:5" ar="4 / 5" hint-size="100%,420px"></dc-import></div>
+          <div data-fadeup="" data-delay="0.12" style="position:relative;margin-top:48px;"><dc-import name="FramedMedia" tag="Behind the scenes" img="../assets/waterfall-canyon.jpg" slot="studio-2" dims="1600 × 2000" cropdims="1280 × 1600" ratio="4:5" ar="4 / 5" hint-size="100%,420px"></dc-import></div>
+        </div>
+      </div>
+      <div style="position:sticky;top:120px;">
+        <span data-reveal="" style="font-family:'JetBrains Mono',monospace;font-size:12px;opacity:.5;">/ The lowdown</span>
+        <p data-reveal="" style="font-size:clamp(20px,2.4vw,30px);line-height:1.28;letter-spacing:-0.01em;margin:16px 0 44px;text-wrap:pretty;">A globally renowned animation studio based in East London. We work across advertising, interactive media, music videos and our own original content.</p>
+        <span data-reveal="" style="font-family:'JetBrains Mono',monospace;font-size:12px;opacity:.5;">/ Awards &amp; mentions</span>
+        <ul data-reveal="" style="list-style:none;margin:16px 0 0;padding:0;display:flex;flex-direction:column;">
+          <sc-for list="{{ awards }}" as="a" hint-placeholder-count="6">
+            <li class="awardrow" style="display:flex;justify-content:space-between;align-items:center;padding:15px 0;border-top:1px solid rgba(17,16,16,.14);font-family:'JetBrains Mono',monospace;font-size:14px;transition:padding .35s,opacity .35s;cursor:pointer;">
+              <span>{{ a.name }}</span><span style="opacity:.4;">{{ a.year }} ↗</span>
+            </li>
+          </sc-for>
+        </ul>
+      </div>
+    </div>
+
+    <!-- press marquee -->
+    <div style="margin-top:90px;border-top:1px solid rgba(17,16,16,.14);border-bottom:1px solid rgba(17,16,16,.14);padding:22px 0;overflow:hidden;white-space:nowrap;">
+      <div data-marquee-track="" data-speed="-0.6" style="display:inline-flex;gap:0;will-change:transform;">
+        <span style="display:inline-flex;">{{ pressA }}</span><span style="display:inline-flex;">{{ pressA }}</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ QUOTE ============ -->
+  <section data-nav-color="#EB3D63" data-screen-label="Quote" style="position:relative;z-index:1;padding:100px 24px 120px;text-align:center;background:#f4f3ef;">
+    <span data-reveal="" style="font-family:'JetBrains Mono',monospace;font-size:12px;opacity:.5;">/ Word on the street</span>
+    <blockquote data-clip="" style="margin:26px auto 0;max-width:1100px;font-size:clamp(48px,10vw,160px);font-weight:600;letter-spacing:-0.04em;line-height:.92;">“Bellissimo.”</blockquote>
+    <p data-reveal="" style="margin:26px 0 0;font-family:'JetBrains Mono',monospace;font-size:13px;opacity:.6;">— a very famous director</p>
+  </section>
+
+  <!-- ============ CLIENTS ============ -->
+  <section data-clients="" data-dark="" data-nav-color="#FFAB1D" data-screen-label="Clients" style="position:relative;z-index:1;padding:100px 0;background:#111010;color:#f4f3ef;">
+    <div style="padding:0 24px;">
+      <span data-reveal="" style="font-family:'JetBrains Mono',monospace;font-size:12px;opacity:.5;">/ Clients + partners</span>
+    </div>
+    <div style="margin-top:44px;display:flex;flex-direction:column;gap:20px;">
+      <div style="overflow:hidden;white-space:nowrap;"><div data-marquee-track="" data-speed="-0.75" style="display:inline-flex;will-change:transform;">{{ clientsA }}{{ clientsA }}</div></div>
+      <div style="overflow:hidden;white-space:nowrap;"><div data-marquee-track="" data-speed="0.55" style="display:inline-flex;will-change:transform;">{{ clientsB }}{{ clientsB }}</div></div>
+    </div>
+
+    <!-- showreel band -->
+    <div style="margin-top:90px;padding:0 24px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:20px;">
+      <div style="display:flex;align-items:center;gap:22px;">
+        <span data-reveal="" style="font-family:'JetBrains Mono',monospace;font-size:13px;opacity:.6;">Showreel */* 2025</span>
+        <span data-reveal="" style="font-family:'JetBrains Mono',monospace;font-size:13px;opacity:.6;">1:26</span>
+      </div>
+      <span data-reveal="" style="font-family:'JetBrains Mono',monospace;font-size:13px;opacity:.45;">STUDIO © MMXXVI</span>
+    </div>
+  </section>
+
+  <!-- ============ NEWS (last section — footer/contact is revealed beneath when this half-flips) ============ -->
+  <section data-news="" data-no-sectionpeel="" data-nav-color="#2092EC" data-screen-label="News" style="padding:120px 24px;background:#f4f3ef;position:relative;z-index:3;min-height:100vh;box-sizing:border-box;transform-origin:0% 100%;transition:transform .35s cubic-bezier(.16,1,.3,1),opacity .35s,border-width .4s ease;will-change:transform;border:0 solid #fff;">
+    <div style="display:flex;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;gap:20px;">
+      <div>
+        <span data-reveal="" style="font-family:'JetBrains Mono',monospace;font-size:12px;opacity:.5;">/ From the studio</span>
+        <h2 data-clip="" style="margin:14px 0 0;font-size:clamp(40px,7vw,104px);font-weight:600;letter-spacing:-0.04em;line-height:.9;">News</h2>
+      </div>
+      <a href="#top" data-reveal="" class="pill" style="border:1px solid rgba(17,16,16,.25);border-radius:999px;padding:11px 20px;font-family:'JetBrains Mono',monospace;font-size:13px;transition:all .3s;">See all [ 20 ]</a>
+    </div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:44px;">
+      <sc-for list="{{ news }}" as="n" hint-placeholder-count="2">
+        <a href="#top" data-reveal="" class="newscard" style="display:block;border-radius:14px;overflow:hidden;background:#e9e7e0;transition:transform .4s cubic-bezier(.16,1,.3,1);">
+          <dc-import name="FramedMedia" tag="{{ n.cat }}" img="{{ n.img }}" slot="{{ n.slot }}" dims="1920 × 1080" cropdims="1600 × 900" ratio="16:9" ar="16 / 9" hint-size="100%,240px"></dc-import>
+          <div style="padding:24px 26px 30px;">
+            <div style="display:flex;gap:14px;font-family:'JetBrains Mono',monospace;font-size:11px;opacity:.55;"><span>/ {{ n.cat }}</span><span>*/* {{ n.date }}</span></div>
+            <h3 style="margin:14px 0 0;font-size:clamp(20px,2.2vw,28px);font-weight:500;letter-spacing:-0.02em;line-height:1.12;">{{ n.title }}</h3>
+          </div>
+        </a>
+      </sc-for>
+    </div>
+  </section>
+
+  <!-- spacer: after News scrolls off, drives the CTA-panel peel that reveals the footer -->
+  <div data-newsspacer="" style="height:210vh;pointer-events:none;"></div>
+
+  <!-- ============ FOOTER / CONTACT ============ -->
+  <footer id="contact" data-footer="" data-dark="" data-screen-label="Footer" style="position:fixed;top:0;left:0;right:0;z-index:0;height:100vh;box-sizing:border-box;background:#111010;color:#f4f3ef;padding:80px clamp(24px,6vw,96px) 30px;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;opacity:0;visibility:hidden;transition:opacity .5s ease;">
+    <div data-footinner="" style="transform:translateY(46px);opacity:0;transition:transform 1s cubic-bezier(.16,1,.3,1),opacity 1s;">
+      <div style="display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:40px;border-top:2px dotted rgba(244,243,239,.3);padding-top:30px;">
+        <div style="align-self: flex-start">
+          <span style="font-family:'JetBrains Mono',monospace;font-size:12px;opacity:.5;">/ Reach out</span>
+          <p style="margin:12px 0 0;font-size:clamp(20px,2.4vw,34px);letter-spacing:-0.01em;line-height:1.15;">info@studio.example<br><span style="opacity:.6;">*/* +44 (0)20 3002 0224</span></p>
+        </div>
+        <div style="display:flex;gap:clamp(40px,5vw,80px);flex-wrap:wrap;">
+          <div>
+            <span style="font-family:'JetBrains Mono',monospace;font-size:12px;opacity:.5;">/ Find us</span>
+            <p style="margin:12px 0 0;font-size:15px;line-height:1.6;opacity:.85;">Studio 01<br>De Beauvoir Block, 92–96<br>De Beauvoir Road<br>London, N1 4EN</p>
+          </div>
+          <div>
+            <span style="font-family:'JetBrains Mono',monospace;font-size:12px;opacity:.5;">/ Social</span>
+            <ul style="list-style:none;margin:12px 0 0;padding:0;display:flex;flex-direction:column;gap:7px;font-size:15px;">
+              <sc-for list="{{ socials }}" as="s" hint-placeholder-count="6">
+                <li><a href="#contact" class="sociallink" style="opacity:.85;transition:opacity .25s;">{{ s }} ↗</a></li>
+              </sc-for>
+            </ul>
+          </div>
+          <div>
+            <span style="font-family:'JetBrains Mono',monospace;font-size:12px;opacity:.5;">/ Nav</span>
+            <ul style="list-style:none;margin:12px 0 0;padding:0;display:flex;flex-direction:column;gap:7px;font-size:15px;">
+              <sc-for list="{{ navItems }}" as="item" hint-placeholder-count="7">
+                <li><a href="{{ item.href }}" data-nav-to="{{ item.to }}" class="sociallink" style="opacity:.85;transition:opacity .25s;">{{ item.label }}</a></li>
+              </sc-for>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;padding:20px 0 6px;border-top:1px solid rgba(244,243,239,.15);margin-top:clamp(40px,7vw,90px);font-family:'JetBrains Mono',monospace;font-size:11px;opacity:.55;">
+        <span>© STUDIO ANIMATION 2026</span>
+        <span>*/* Original template · not affiliated with any studio</span>
+        <a href="#top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ CTA PANEL (revealed when News peels; then it peels to reveal the footer) ============ -->
+  <section data-cta="" data-dark="" style="position:fixed;top:0;left:0;right:0;z-index:1;height:100vh;box-sizing:border-box;background:#FFAB1D;color:#111010;padding:80px clamp(24px,6vw,96px) 30px;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;visibility:hidden;transform-origin:50% 100%;">
+    <div style="position:absolute;inset:0;background:url('../assets/cta-lineart.png') center/cover no-repeat;opacity:.5;mix-blend-mode:multiply;pointer-events:none;"></div>
+    <div data-cta-inner="" style="transform: translate(0px, 40px) scaleX(0.53); transition: opacity .9s ease,transform .9s cubic-bezier(.16,1,.3,1); width: 436px; height: 88px; opacity: 0.53; overflow: hidden; border-radius: 32px">
+      <span style="font-family: 'JetBrains Mono',monospace; font-size: 13px; opacity: .6; display: none">/ Got a project?</span>
+      <a href="#contact" data-magnetic="" style="display: inline-flex; align-items: center; gap: 12px; margin-top: 22px; border: 1px solid rgba(17,16,16,.5); border-radius: 999px; padding: 14px 26px; font-family: 'JetBrains Mono',monospace; font-size: 15px; transition: transform .25s cubic-bezier(.2,.8,.2,1); will-change: transform; background-color: #EADAC9">
+        <span style="width:8px;height:8px;border-radius:50%;background:#111010;"></span>Let's start a project →
+      </a>
+    </div>
+    <div style="overflow:hidden;">
+      <div data-cta-word="" style="font-size:clamp(88px,22vw,300px);font-weight:700;letter-spacing:-0.05em;line-height:.8;white-space:nowrap;transform:translateY(35%);opacity:0;transition:transform 1s cubic-bezier(.16,1,.3,1),opacity 1s;">STUDIO°</div>
+    </div>
+  </section>
+
+  <!-- ============ PAGE-PEEL OVERLAY (nav destinations lift-and-peel over Home) ============ -->
+  <div data-pagelayer="" style="position:fixed;inset:0;z-index:90;pointer-events:none;perspective:1800px;">
+    <sc-for list="{{ subpages }}" as="sp" hint-placeholder-count="5">
+      <section data-subpage="{{ sp.key }}" style="position:absolute;inset:0;pointer-events:none;transform:translateY(-132%) rotate(-32deg);transform-origin:0% 100%;transition:transform 1.6s cubic-bezier(.68,0,.18,1), border-width .45s ease;will-change:transform;box-sizing:border-box;border:0 solid #fff;background:{{ sp.bg }};color:{{ sp.fg }};overflow:hidden;box-shadow:0 40px 120px rgba(0,0,0,.5);">
+        <div style="position:absolute;inset:0;">
+          <image-slot id="{{ sp.slot }}" src="{{ sp.img }}" shape="rect" fit="cover" placeholder="{{ sp.label }} media"></image-slot>
+        </div>
+        <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.2),rgba(0,0,0,.55));pointer-events:none;"></div>
+        <!-- decorative dotted lines -->
+        <div style="position:absolute;left:clamp(24px,7vw,120px);right:clamp(24px,7vw,120px);top:132px;border-top:2px dotted currentColor;opacity:.5;"></div>
+        <div style="position:absolute;left:clamp(24px,7vw,120px);top:132px;bottom:120px;border-left:2px dotted currentColor;opacity:.28;"></div>
+        <div style="position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:0 clamp(48px,9vw,160px);box-sizing:border-box;">
+          <span style="font-family:'JetBrains Mono',monospace;font-size:13px;opacity:.75;">/ {{ sp.tag }}</span>
+          <h1 style="margin:12px 0 0;font-size:clamp(56px,13vw,200px);font-weight:600;letter-spacing:-0.04em;line-height:.86;">{{ sp.label }}</h1>
+          <p style="max-width:520px;margin:24px 0 0;font-size:clamp(16px,1.6vw,20px);line-height:1.4;opacity:.92;text-wrap:pretty;">{{ sp.body }}</p>
+        </div>
+      </section>
+    </sc-for>
+  </div>
+
+  <!-- ambient sound toggle -->
+  <button data-sound="" aria-label="Toggle ambient sound" style="position:fixed;right:24px;bottom:72px;z-index:120;display:inline-flex;align-items:center;gap:10px;border:1px solid rgba(244,243,239,.55);background:rgba(17,16,16,.5);backdrop-filter:blur(8px);color:#f4f3ef;border-radius:999px;padding:10px 15px;font-family:'JetBrains Mono',monospace;font-size:12px;cursor:pointer;transition:transform .25s,opacity .25s;opacity:.85;">
+    <span data-eq="" style="display:inline-flex;align-items:flex-end;gap:2px;height:12px;">
+      <span style="width:2px;height:5px;background:currentColor;display:block;transform-origin:bottom;"></span>
+      <span style="width:2px;height:12px;background:currentColor;display:block;transform-origin:bottom;"></span>
+      <span style="width:2px;height:7px;background:currentColor;display:block;transform-origin:bottom;"></span>
+    </span>
+    <svg data-sound-icon="" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M4 9v6h4l5 4V5L8 9H4z"></path>
+      <path data-sound-wave="" d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12" style="opacity:0;transition:opacity .3s;"></path>
+      <line data-sound-mute="" x1="17" y1="9" x2="22" y2="15" style="opacity:1;transition:opacity .3s;"></line>
+      <line data-sound-mute="" x1="22" y1="9" x2="17" y2="15" style="opacity:1;transition:opacity .3s;"></line>
+    </svg>
+  </button>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  renderVals() {
+    const navItems = [
+      { label: 'Home', href: '#top', to: 'home' }, { label: 'Work', href: '#top', to: 'work' },
+      { label: 'Entertainment', href: '#top', to: 'entertainment' }, { label: 'About', href: '#top', to: 'about' },
+      { label: 'Feed', href: '#top', to: 'feed' }, { label: 'Podcast', href: '#top', to: 'podcast' },
+      { label: 'Contact', href: '#contact', to: 'contact-scroll' },
+    ];
+    const subpages = [
+      { key: 'work', label: 'Work', tag: 'selected projects', bg: '#224193', fg: '#f4f3ef', body: 'A reel of recent commissions — commercials, music videos and original films.', slot: 'page-work', img: '../assets/sky-city-ring.jpg' },
+      { key: 'entertainment', label: 'Entertainment', tag: 'original content', bg: '#EB3D63', fg: '#f4f3ef', body: 'Our own IP: series, shorts and worlds made in-house.', slot: 'page-ent', img: '../assets/art-nouveau-street.jpg' },
+      { key: 'about', label: 'About', tag: 'the studio', bg: '#0D9394', fg: '#f4f3ef', body: 'A globally renowned animation studio based in East London.', slot: 'page-about', img: '../assets/lantern-balcony-city.jpg' },
+      { key: 'feed', label: 'Feed', tag: 'from the studio', bg: '#FFAB1D', fg: '#111010', body: 'News, events and behind-the-scenes from the team.', slot: 'page-feed', img: '../assets/airship-cliffside.jpg' },
+      { key: 'podcast', label: 'Podcast', tag: 'listen in', bg: '#111010', fg: '#f4f3ef', body: 'Conversations on craft, process and the industry.', slot: 'page-podcast', img: '../assets/waterfall-canyon.jpg' },
+    ];
+    const projects = [
+      { slot: 'proj-1', index: '01 — 03', tag: 'Music video', title: 'The Mountain', placeholder: 'Project still 01', img: '../assets/sky-city-ring.jpg', dims: '1920 × 1080', cropdims: '1251 × 729' },
+      { slot: 'proj-2', index: '02 — 03', tag: 'Original film', title: 'Here, Tomorrow', placeholder: 'Project still 02', img: '../assets/art-nouveau-street.jpg', dims: '2048 × 1152', cropdims: '1780 × 1000' },
+      { slot: 'proj-3', index: '03 — 03', tag: 'Games / cinematic', title: 'Hero', placeholder: 'Project still 03', img: '../assets/lantern-balcony-city.jpg', dims: '3840 × 2160', cropdims: '2560 × 1440' },
+    ];
+    const awards = [
+      { name: 'BAFTA', year: '’14' }, { name: 'AD Young Gun Award', year: '’24' },
+      { name: 'British Animation Awards', year: '’23' }, { name: 'Annecy', year: '’24' },
+      { name: 'Clio', year: '’22' }, { name: 'D&AD', year: '’24' },
+    ];
+    const press = ['GQ', 'NME', 'The Verge', 'Variety', 'The Hollywood Reporter', 'BBC', 'WIRED', 'Rolling Stone', 'Polygon', 'Hypebeast', 'The Independent', 'NBC News'];
+    const clients1 = ['Gucci', 'Riot Games', 'Mercedes-Benz', 'Virgin', 'Gorillaz', 'Garena', 'Doritos'];
+    const clients2 = ['Estée Lauder', 'Kenzo', 'Unilever', 'Vice', 'Sanrio', 'Honda', 'Channel 4', 'Ubisoft'];
+    const news = [
+      { slot: 'news-1', cat: 'Studio News', date: '27 */* 02 */* 2026', title: 'Inside a new esoteric animated film — a deep dive into mid-century animation techniques.', placeholder: 'News thumbnail 01', img: '../assets/art-nouveau-street.jpg' },
+      { slot: 'news-2', cat: 'Studio News', date: '18 */* 05 */* 2026', title: 'Fried chicken & hot sauce pop-up! A one-day-only event at the studio this Sunday.', placeholder: 'News thumbnail 02', img: '../assets/lantern-balcony-city.jpg' },
+    ];
+    const socials = ['YouTube', 'Instagram', 'TikTok', 'X', 'Facebook', 'LinkedIn'];
+
+    const chip = (t, dim) => React.createElement('span', { key: t + Math.random(), className: dim ? 'clientchip' : 'presschip', style: {
+      fontFamily: "'JetBrains Mono', monospace", fontSize: dim ? '20px' : '18px',
+      padding: '0 26px', opacity: dim ? 0.9 : 1, letterSpacing: '-0.01em',
+      display: 'inline-flex', alignItems: 'center', gap: '26px',
+    } }, t, React.createElement('span', { style: { opacity: 0.3 } }, '*/*'));
+
+    const run = (arr, dim) => React.createElement('span', { style: { display: 'inline-flex' } }, arr.map(t => chip(t, dim)));
+
+    return {
+      navItems, subpages, projects, awards, news, socials,
+      pressA: run(press, false),
+      clientsA: run(clients1, true),
+      clientsB: run(clients2, true),
+    };
+  }
+
+  // wrap each letter of an element's text nodes in an inline-block span (leaves child elements intact)
+  splitLetters(el) {
+    const spans = [];
+    Array.from(el.childNodes).forEach(node => {
+      if (node.nodeType !== 3) return;
+      const frag = document.createDocumentFragment();
+      node.textContent.split('').forEach(ch => {
+        if (ch === ' ') { frag.appendChild(document.createTextNode(' ')); return; }
+        const s = document.createElement('span');
+        s.textContent = ch; s.style.display = 'inline-block'; s.style.willChange = 'transform, opacity';
+        frag.appendChild(s); spans.push(s);
+      });
+      el.replaceChild(frag, node);
+    });
+    return spans;
+  }
+
+  // letters form into existence in RANDOM order, each briefly cycling symbols before settling to its glyph
+  formIn(spans, spread, symbolMs) {
+    if (!this._letterIvs) this._letterIvs = [];
+    const glyphs = '/*<>[]#%01=+—·:╱╲◇▚▞';
+    spans.forEach(s => {
+      const fin = s.textContent;
+      s.style.opacity = '0';
+      s.style.transform = 'translateY(0.28em)';
+      s.style.transition = 'opacity .3s ease, transform .5s cubic-bezier(.16,1,.3,1)';
+      const delay = Math.random() * spread; // random, not sequential
+      const to = setTimeout(() => {
+        s.style.opacity = '1'; s.style.transform = 'none';
+        const t0 = performance.now();
+        const iv = setInterval(() => {
+          if (performance.now() - t0 >= symbolMs) { clearInterval(iv); s.textContent = fin; return; }
+          s.textContent = glyphs[Math.floor(Math.random() * glyphs.length)]; // symbol → letter
+        }, 55);
+        this._letterIvs.push(iv);
+      }, delay * 1000);
+      this._letterIvs.push(to);
+    });
+    return spread + symbolMs / 1000;
+  }
+
+  setupIntro(reduce) {
+    const q = (s) => document.querySelector(s), qa = (s) => Array.from(document.querySelectorAll(s));
+    const video = q('[data-hero-video]'), nav = q('[data-nav]');
+    const lines = qa('[data-hero-line]'), navlinks = qa('.navlink');
+    const brand = q('[data-brand]'), subtitle = q('[data-subtitle]');
+    const cTop = q('[data-curtain-top]'), cBot = q('[data-curtain-bot]');
+    const fpsWrap = q('[data-fpswrap]'), fps = q('[data-fps]');
+    const hideIntroBits = () => {
+      if (fpsWrap) fpsWrap.style.display = 'none';
+      [cTop, cBot].forEach(c => { if (c) c.style.display = 'none'; });
+    };
+
+    const finish = () => {
+      if (this._fpsRaf) cancelAnimationFrame(this._fpsRaf);
+      if (fps) fps.textContent = '24';
+      if (video) { video.style.transition = 'none'; video.style.opacity = '1'; }
+      if (fpsWrap) fpsWrap.style.opacity = '0';
+      // a thin transparent line opens at the centre, then the halves part up and down
+      [[cTop, -1], [cBot, 1]].forEach(([c, dir]) => {
+        if (!c) return;
+        c.style.transition = 'transform .35s cubic-bezier(.3,0,.2,1)';
+        c.style.transform = 'translateY(' + (dir * 3) + 'px)';
+      });
+      this._curtainTimer = setTimeout(() => {
+        [[cTop, -1], [cBot, 1]].forEach(([c, dir]) => {
+          if (!c) return;
+          c.style.transition = 'transform 1.5s cubic-bezier(.76,0,.24,1)';
+          c.style.transform = 'translateY(' + (dir * 101) + '%)';
+        });
+        lines.forEach(l => { l.style.transition = 'color .9s ease'; l.style.color = ''; });
+        if (nav) nav.style.color = '';
+        if (this._revealNavMenu) this._revealNavMenu();
+        this._curtainTimer = setTimeout(hideIntroBits, 1600);
+      }, 450);
+      window.__studioIntroDone = true;
+    };
+
+    if (reduce || window.__studioIntroDone) {
+      hideIntroBits();
+      if (video) video.style.opacity = '1';
+      lines.forEach(l => { l.style.color = ''; });
+      window.__studioIntroDone = true;
+      return;
+    }
+
+    // green hold: video hidden, header text dark for contrast on the light-green canvas
+    if (video) video.style.opacity = '0';
+    lines.forEach(l => { l.style.color = '#111010'; });
+    if (nav) { nav.style.color = '#111010'; nav.style.textShadow = 'none'; }
+
+    // EVERY letter — nav wordmark, subtitle, all nav links, and the hero title — forms concurrently in random order
+    const navSpans = [];
+    [brand, subtitle].forEach(el => { if (el) this.splitLetters(el).forEach(s => navSpans.push(s)); });
+    // the top-right index stays hidden during the opening; it forms in as the curtain parts
+    const navMenu = nav ? nav.querySelector('nav') : null;
+    if (navMenu) navMenu.style.visibility = 'hidden';
+    this._revealNavMenu = () => {
+      if (!navMenu) return;
+      const spans = [];
+      navlinks.forEach(el => this.splitLetters(el).forEach(s => spans.push(s)));
+      navMenu.style.visibility = '';
+      this.formIn(spans, 0.9, 320);
+    };
+    const titleSpans = [];
+    lines.forEach(l => this.splitLetters(l).forEach(s => titleSpans.push(s)));
+
+    const tNav = this.formIn(navSpans, 1.5, 450);
+    const tTitle = this.formIn(titleSpans, 1.6, 480);
+    const total = Math.max(tNav, tTitle) * 1000 + 200;
+    const t0 = performance.now();
+    const tick = () => {
+      const k = Math.min(1, (performance.now() - t0) / total);
+      if (fps) fps.textContent = String(Math.floor(k * 24)).padStart(2, '0');
+      if (k < 1) this._fpsRaf = requestAnimationFrame(tick);
+    };
+    tick();
+    this._introTimer = setTimeout(finish, total);
+  }
+
+  componentDidMount() {
+    const q = (s) => document.querySelector(s);
+    const qa = (s) => Array.from(document.querySelectorAll(s));
+    const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const coarse = matchMedia('(pointer: coarse)').matches;
+    const ease = 'cubic-bezier(.16,1,.3,1)';
+
+    // ---- intro: reconstruct hero + nav letters, then reveal the video ----
+    this.setupIntro(reduce);
+
+    // fps counter
+
+
+    // clip-masked line reveals
+    qa('[data-clip]').forEach(el => {
+      if (el._inner) { if (el.__shown) el._inner.style.transform = 'translateY(0)'; return; }
+      const inner = document.createElement('span');
+      inner.style.display = 'block';
+      inner.style.transform = reduce ? 'none' : 'translateY(112%)';
+      inner.style.transition = 'transform 1.05s ' + ease;
+      inner.style.willChange = 'transform';
+      while (el.firstChild) inner.appendChild(el.firstChild);
+      el.appendChild(inner);
+      el.style.overflow = 'hidden';
+      el._inner = inner;
+    });
+
+    // fade + rise reveals
+    qa('[data-reveal]').forEach((el, i) => {
+      if (reduce) return;
+      if (el.__shown) { el.style.opacity = '1'; el.style.transform = 'translateY(0)'; return; }
+      el.style.opacity = '0';
+      el.style.transform = 'translateY(26px)';
+      const d = (i % 4) * 0.06;
+      el.style.transition = 'opacity .9s ' + ease + ' ' + d + 's, transform .9s ' + ease + ' ' + d + 's';
+    });
+
+    // photo wipes
+    qa('[data-photo]').forEach(el => {
+      if (reduce) return;
+      el.style.transition = 'clip-path 1.15s ' + ease + ', transform .9s ' + ease;
+      el.style.willChange = 'clip-path, transform';
+      el.style.clipPath = el.__shown ? 'inset(0 0 0% 0)' : 'inset(0 0 100% 0)';
+    });
+
+    this._reveal = (el) => {
+      if (el.__shown) return; el.__shown = true;
+      if (el._inner) el._inner.style.transform = 'translateY(0)';
+      if (el.hasAttribute('data-reveal')) { el.style.opacity = '1'; el.style.transform = 'translateY(0)'; }
+      if (el.hasAttribute('data-photo')) { if (el.closest('[data-hlreveal]')) return; el.style.clipPath = 'inset(0 0 0% 0)'; }
+    };
+    const io = new IntersectionObserver((ents) => {
+      ents.forEach(e => { if (e.isIntersecting) { this._reveal(e.target); io.unobserve(e.target); } });
+    }, { threshold: 0.1, rootMargin: '0px 0px -6% 0px' });
+    qa('[data-clip],[data-reveal],[data-photo]').forEach(el => io.observe(el));
+    this._io = io;
+
+    // Studio + News-card frames: simple fade-up (no peel)
+    const fadeEls = qa('[data-fadeup]');
+    if (!reduce) fadeEls.forEach(el => {
+      el.style.opacity = '0';
+      el.style.transform = 'translateY(42px)';
+      el.style.willChange = 'transform, opacity';
+      const d = parseFloat(el.getAttribute('data-delay')) || 0;
+      el.style.transition = 'transform 1s cubic-bezier(.16,1,.3,1) ' + d + 's, opacity .9s ease ' + d + 's';
+    });
+    const fio2 = new IntersectionObserver((ents) => ents.forEach(e => {
+      if (e.isIntersecting) { e.target.style.transform = 'none'; e.target.style.opacity = '1'; fio2.unobserve(e.target); }
+    }), { threshold: 0.15, rootMargin: '0px 0px -8% 0px' });
+    if (!reduce) fadeEls.forEach(el => fio2.observe(el));
+    this._fio2 = fio2;
+
+    // Highlights: scroll-scrubbed blueprint-then-image peel — progress is driven by scroll position
+    // (not a timed transition), so it tracks the scrollbar directly and reverses symmetrically as
+    // the block leaves either edge while scrolling up.
+    const hlEls = qa('[data-hlreveal]');
+    if (!reduce) hlEls.forEach(el => {
+      el.style.transformOrigin = '50% 50%';
+      el.style.transition = 'none';
+      el.style.willChange = 'transform';
+      const photo = el.querySelector('[data-photo]');
+      if (photo) { photo.style.transformOrigin = '50% 50%'; photo.style.transition = 'none'; photo.style.clipPath = 'none'; el.__photo = photo; }
+    });
+    if (reduce) hlEls.forEach(el => { const p = el.querySelector('[data-photo]'); if (p) { p.style.clipPath = 'none'; p.style.transform = 'none'; } });
+    this._hlEls = hlEls;
+    this._revealSweep = () => {
+      qa('[data-clip],[data-reveal],[data-photo]').forEach(el => {
+        if (el.__shown) return;
+        const r = el.getBoundingClientRect();
+        if (r.top < window.innerHeight * 0.95 && r.bottom > 0) this._reveal(el);
+      });
+    };
+    window.addEventListener('scroll', this._revealSweep, { passive: true });
+    document.addEventListener('visibilitychange', this._revealSweep);
+    this._revealSweep();
+
+    // clients + partners: letters form into existence (fast) when the section enters
+    const clientSpans = [];
+    qa('.clientchip').forEach(c => this.splitLetters(c).forEach(s => clientSpans.push(s)));
+    if (!reduce) clientSpans.forEach(s => { s.style.opacity = '0'; s.style.transform = 'translateY(0.3em)'; });
+    const clientsSec = q('[data-clients]');
+    if (clientsSec && !reduce) {
+      const cio = new IntersectionObserver((ents) => ents.forEach(e => {
+        if (e.isIntersecting) { this.formIn(clientSpans, 0.7, 260); cio.unobserve(clientsSec); }
+      }), { threshold: 0.2 });
+      cio.observe(clientsSec);
+    }
+
+    // ambient sound
+    const soundBtn = q('[data-sound]');
+    if (soundBtn) soundBtn.addEventListener('click', () => this.toggleSound());
+
+    // footer wordmark reveal is driven by the News peel (see loop) — no observer (footer is fixed)
+
+
+    // project tile hover (CSS)
+    qa('[data-tile]').forEach(tile => {
+      const media = tile.querySelector('[data-tile-media]');
+      const cta = tile.querySelector('[data-tile-cta]');
+      tile.addEventListener('mouseenter', () => {
+        if (media) media.style.transform = 'scale(1.12)';
+        if (cta) { cta.style.opacity = '1'; cta.style.transform = 'translateY(0)'; }
+      });
+      tile.addEventListener('mouseleave', () => {
+        if (media) media.style.transform = 'scale(1.06)';
+        if (cta) { cta.style.opacity = '0'; cta.style.transform = 'translateY(8px)'; }
+      });
+    });
+
+    // award row hover
+    qa('.awardrow').forEach(r => {
+      r.addEventListener('mouseenter', () => { r.style.paddingLeft = '14px'; });
+      r.addEventListener('mouseleave', () => { r.style.paddingLeft = '0'; });
+    });
+
+    // magnetic CTA
+    qa('[data-magnetic]').forEach(m => {
+      m.addEventListener('mousemove', (e) => {
+        const r = m.getBoundingClientRect();
+        m.style.transform = 'translate(' + ((e.clientX - r.left - r.width / 2) * 0.35) + 'px,' + ((e.clientY - r.top - r.height / 2) * 0.4) + 'px)';
+      });
+      m.addEventListener('mouseleave', () => { m.style.transform = 'translate(0,0)'; });
+    });
+
+    // ---- inertia smooth-scroll + velocity marquees + parallax (one rAF loop) ----
+    // parallax targets: translate the inner image-slot (transform = compositor, no layout thrash → no scroll stutter)
+    const parItems = qa('[data-tile] [data-tile-media]').map(m => { const img = m.querySelector('image-slot'); if (img) { img.style.willChange = 'transform'; img.style.display = 'block'; img.style.height = '100%'; } return { m, img }; });
+    const marquees = qa('[data-marquee-track]').map(track => ({
+      track, x: 0, half: 0, speed: parseFloat(track.getAttribute('data-speed')) || -0.6,
+    }));
+    const maxY = () => document.documentElement.scrollHeight - window.innerHeight;
+    const nav = q('[data-nav]');
+    const footerEl = q('[data-footer]'), footInner = q('[data-footinner]');
+    const ctaEl = q('[data-cta]'), ctaInner = q('[data-cta-inner]'), ctaWord = q('[data-cta-word]');
+    const colorSections = qa('[data-nav-color]');
+
+    // cache layout metrics so the rAF loop never reads the DOM (no forced reflow → no stutter)
+    let secMetrics = [], parMetrics = [], tileMetrics = [], hlMetrics = [], newsMetric = null, navH = 0, heroH = 0;
+    const measure = () => {
+      secMetrics = colorSections.map(s => ({ el: s, top: s.offsetTop, h: s.offsetHeight, color: s.getAttribute('data-nav-color'), dark: s.hasAttribute('data-dark'), peel: !s.hasAttribute('data-no-sectionpeel') }));
+      parMetrics = parItems.map(({ m, img }) => ({ img, top: m.offsetTop, h: m.offsetHeight }));
+      tileMetrics = qa('[data-tilepeel]').map(el => ({ el, top: el.offsetTop, h: el.offsetHeight }));
+      hlMetrics = (this._hlEls || qa('[data-hlreveal]')).map(el => ({ el, top: el.offsetTop, h: el.offsetHeight }));
+      // the last frame ends up shifted down by its chain delay — pad the section by exactly that much
+      if (!reduce && hlMetrics.length) {
+        const vh0 = window.innerHeight, RANGE = vh0 * 2.1, LEAD = vh0;
+        let chainFinish = -Infinity, delay = 0;
+        hlMetrics.forEach(m => { const ns = m.top - vh0; const st = Math.max(ns, chainFinish - LEAD); chainFinish = st + RANGE; delay = st - ns; });
+        const hlSec = (q('[data-hlgrid]') || {}).closest ? q('[data-hlgrid]').closest('section') : null;
+        if (hlSec) hlSec.style.paddingBottom = Math.max(0, 120 + delay - 150).toFixed(0) + 'px';
+      }
+      const ne = q('[data-news]'); newsMetric = ne ? { el: ne, top: ne.offsetTop, h: ne.offsetHeight } : null;
+      const sp = q('[data-newsspacer]'); this._newsSpacerH = sp ? sp.offsetHeight : window.innerHeight * 0.9;
+      const sp2 = q('[data-ctaspacer]'); this._ctaSpacerH = sp2 ? sp2.offsetHeight : window.innerHeight * 0.9;
+      navH = nav ? nav.getBoundingClientRect().bottom : 0;
+      heroH = (q('#top') || {}).offsetHeight || window.innerHeight;
+    };
+    measure();
+    this._measure = measure;
+    window.addEventListener('resize', measure);
+    window.addEventListener('load', measure);
+    setTimeout(measure, 400); setTimeout(measure, 1200);
+    // Highlights frames mount async (child DC) — re-measure whenever the grid's real size lands,
+    // instead of guessing with fixed delays, so the chained scroll math always uses correct offsets.
+    const hlGrid = q('[data-hlgrid]');
+    if (hlGrid && window.ResizeObserver) {
+      let roRaf = null;
+      this._hlRO = new ResizeObserver(() => { if (roRaf) return; roRaf = requestAnimationFrame(() => { roRaf = null; measure(); }); });
+      this._hlRO.observe(hlGrid);
+    }
+
+    let target = window.scrollY, current = window.scrollY, vel = 0, self = false;
+    const smooth = !reduce && !coarse;
+    if (smooth) {
+      this._wheel = (e) => { e.preventDefault(); if (this._activePage) return; target = Math.max(0, Math.min(maxY(), target + e.deltaY)); };
+      window.addEventListener('wheel', this._wheel, { passive: false });
+    }
+    this._scroll = () => { if (self) { self = false; return; } target = current = window.scrollY; };
+    window.addEventListener('scroll', this._scroll, { passive: true });
+    const smoothTo = (y) => { y = Math.max(0, Math.min(maxY(), y)); if (smooth) target = y; else window.scrollTo({ top: y, behavior: 'smooth' }); };
+
+    // ---- lift-and-peel page navigation: nav destinations peel in over Home and lift away to leave ----
+    const subEls = qa('[data-subpage]');
+    const TRANSP = 'transform 1.6s cubic-bezier(.68,0,.18,1), border-width .45s ease';
+    this._activePage = null;
+    const showPage = (key) => {
+      this._activePage = key || null;
+      subEls.forEach(el => {
+        const active = el.getAttribute('data-subpage') === key;
+        el.style.transition = TRANSP;
+        el.style.pointerEvents = active ? 'auto' : 'none';
+        el.style.borderWidth = '13px';   // white flip-border pops during transit (demo look)
+        el.style.transform = active ? 'translateY(0) rotate(0deg)' : 'translateY(-132%) rotate(-32deg)';
+      });
+      clearTimeout(this._pbt);
+      this._pbt = setTimeout(() => subEls.forEach(el => { el.style.borderWidth = '0px'; }), 1700);
+      if (nav) nav.style.transform = 'translateY(0)';
+      if (key) { const sp = subEls.find(e => e.getAttribute('data-subpage') === key); if (sp && nav) { nav.style.color = getComputedStyle(sp).color; nav.style.textShadow = 'none'; } }
+    };
+    this._showPage = showPage;
+
+    // ---- Contact: smooth-scroll (medium pace) to the News section; News half-flips at the bottom,
+    //      revealing the fixed footer/contact beneath. No separate contact page. ----
+    qa('[data-nav] a, footer a[href^="#"]').forEach(a => {
+      a.addEventListener('click', (e) => {
+        e.preventDefault();
+        const to = a.getAttribute('data-nav-to');
+        if (to === 'contact-scroll') { if (this._activePage) showPage(null); this._navLerp = 0.035; smoothTo(maxY()); return; }
+        if (to && to !== 'home') { showPage(to); return; }
+        if (to === 'home') { showPage(null); smoothTo(0); return; }
+        if (this._activePage) showPage(null);
+        const id = a.getAttribute('href') || '#top';
+        const el = id === '#top' ? null : document.querySelector(id);
+        smoothTo(id === '#top' ? 0 : (el ? el.getBoundingClientRect().top + current : 0));
+      });
+    });
+
+    let lastY = window.scrollY, navHidden = false;
+
+    const loop = () => {
+      try { loopBody(); } catch (err) { window.__loopErr = String(err && err.stack || err); if (!this._loopErrLogged) { console.error('scroll loop error:', err); this._loopErrLogged = true; } }
+      this._raf = requestAnimationFrame(loop);
+    };
+    const loopBody = () => {
+      if (smooth) {
+        const nc = current + (target - current) * (this._navLerp || 0.1);
+        if (this._navLerp && Math.abs(target - nc) < 1.5) this._navLerp = null;
+        vel = nc - current;
+        current = nc;
+        if (Math.abs(nc - window.scrollY) >= 0.4) { self = true; window.scrollTo(0, nc); }
+      } else {
+        vel = window.scrollY - current; current = window.scrollY; target = current;
+      }
+      marquees.forEach(m => {
+        if (m.half < 10) m.half = m.track.scrollWidth / 2;
+        m.x += m.speed - vel * 0.4;
+        if (m.half >= 10) { if (m.x <= -m.half) m.x += m.half; if (m.x > 0) m.x -= m.half; }
+        m.track.style.transform = 'translate3d(' + m.x + 'px,0,0)';
+      });
+      const vh = window.innerHeight;
+      const half = vh / 2;
+      parMetrics.forEach(({ img, top, h }) => {
+        if (!img) return;
+        const rTop = top - current;                 // no getBoundingClientRect → no reflow
+        const prog = (rTop + h / 2 - half) / vh;
+        img.style.transform = 'translateY(' + (prog * -18).toFixed(1) + 'px) scale(1.1)';
+      });
+      if (this._soundOn) {
+        const tt = Date.now() / 1000;
+        qa('[data-eq] span').forEach((b, i) => { b.style.transform = 'scaleY(' + (0.35 + 0.65 * Math.abs(Math.sin(tt * (2.2 + i * 0.9) + i))) + ')'; });
+      }
+      const hv = q('[data-hero-video]');
+      if (hv && hv.paused && hv.readyState >= 2) hv.play().catch(() => {});
+      const arrow = q('[data-scroll-arrow]');
+      if (arrow) arrow.style.transform = 'translateY(' + (Math.sin(Date.now() / 400) * 3) + 'px)';
+
+      // ---- section-scroll peel: sections tilt as they exit the top (skips oversized/handled sections) ----
+      let hit = null;
+      if (!this._activePage) {
+        secMetrics.forEach(({ el, top, h, color, dark, peel }) => {
+          const rTop = top - current, rBot = rTop + h;
+          if (peel) {
+            let p = 0;
+            if (rTop < 0 && rBot > 0) p = Math.min(1, -rTop / (vh * 0.9));
+            else if (rBot <= 0) p = 1;
+            if (p > 0.001) {
+              el.style.transformOrigin = 'center bottom';
+              el.style.transform = 'perspective(1700px) rotateX(' + (p * 52).toFixed(2) + 'deg)';
+              el.style.opacity = (1 - p * 0.55).toFixed(3);
+            } else if (el.style.transform) { el.style.transform = 'none'; el.style.opacity = '1'; }
+          }
+          if (rTop <= (navH - 6) && rBot >= (navH - 6)) hit = { color, dark };
+        });
+
+        // Highlights: progress is chained — frame i's animation window can't begin until frame i-1's
+        // has finished (based purely on scroll position, no added blank space, no scroll-locking).
+        if (!reduce) {
+          const RANGE = vh * 2.1;
+          const LEAD = vh * 1;   // how early the next frame starts before the previous settles
+          let chainFinish = -Infinity;
+          const results = [];
+          hlMetrics.forEach(m => {
+            const naturalStart = m.top - vh;
+            const start = Math.max(naturalStart, chainFinish - LEAD);
+            chainFinish = start + RANGE;
+            const lp = Math.max(0, Math.min(1, (current - start) / RANGE));
+            results.push({ m, lp, settle: start + RANGE, chainDelay: start - naturalStart });
+          });
+          const ease = (t) => t * t * (3 - 2 * t);
+          results.forEach((r, i) => {
+            const p = ease(r.lp);
+            const fp = 1 - p;
+            // once settled, cancel the page's natural upward scroll so the frame HOLDS in view while
+            // the next one peels in over it; when that one settles, release and let it scroll away.
+            let drift = 0, holdUntil = r.settle;
+            const isLast = i === results.length - 1;
+            if (!isLast) {
+              // hold in view until the next frame has settled, then UNLOCK — unwind the held offset
+              // back to 0 at scroll speed so the frame rejoins normal flow instead of staying
+              // displaced (which is what made it drag upward and slide off oddly).
+              holdUntil = results[i + 1].settle + vh * 0.9;
+              const held = Math.max(0, Math.min(current, holdUntil) - r.settle);
+              const released = Math.max(0, current - holdUntil);
+              drift = Math.max(0, held - released);
+            }
+            // add back the scroll that passed while this frame waited its turn, so it lands in the
+            // viewport instead of at the (already scrolled past) spot its own layout position implies
+            // after settling, once you scroll 100px further the frame takes on a small extra tilt
+            // (continuing anti-clockwise) and lifts up slightly, then fades away
+            const past = current - r.settle;
+            // exit: once settled and scrolled on, tilt anti-clockwise and push out through the top-left corner while fading
+            const exitRaw = !isLast && past > 100 ? Math.min(1, (past - 100) / (vh * 0.9)) : 0;
+            const ex = exitRaw * exitRaw;
+            const exX = -ex * window.innerWidth * 0.6;
+            const exY = -ex * vh * 0.9;
+            r.m.el.style.transform = 'translate(' + exX.toFixed(1) + 'px,' + (drift + r.chainDelay + exY).toFixed(1) + 'px) rotate(' + (fp * 22 - ex * 18).toFixed(2) + 'deg) scale(' + (0.78 + p * 0.22).toFixed(3) + ')';
+            r.m.el.style.opacity = (1 - Math.min(1, exitRaw * 1.15)).toFixed(3);
+            let photo = r.m.el.__photo;
+            if (!photo) { photo = r.m.el.querySelector('[data-photo]'); if (photo) { photo.style.transformOrigin = '50% 50%'; photo.style.transition = 'none'; photo.style.clipPath = 'none'; r.m.el.__photo = photo; } }
+            if (photo) {
+              const ilp = Math.max(0, Math.min(1, (r.lp - 0.12) / 0.88));
+              const ip = ease(ilp);
+              const ifp = 1 - ip;
+              photo.style.transform = 'rotate(' + (ifp * 22).toFixed(2) + 'deg) scale(' + (0.78 + ip * 0.22).toFixed(3) + ')';
+            }
+          });
+        }
+
+
+        // News: stays put once fully in view; the peel only plays as you pull down through the trailing
+        // spacer, lifting News away to reveal the footer/contact beneath (gives time on News first).
+        // News scrolls off normally (no peel). Behind it sits the fixed CTA panel ("Let's start a
+        // project" + STUDIO°); once News clears, THAT panel peels up to reveal the footer.
+        if (newsMetric && ctaEl) {
+          const slideStart = newsMetric.top + newsMetric.h - vh;   // News fills the screen
+          const over = current - slideStart;
+          newsMetric.el.style.transform = 'none';
+          newsMetric.el.style.borderWidth = '0px';
+          if (over <= 0) {
+            ctaEl.style.visibility = 'hidden';
+            if (footerEl) { footerEl.style.opacity = '0'; footerEl.style.visibility = 'hidden'; }
+          } else {
+            ctaEl.style.visibility = 'visible';
+            const slideP = Math.min(1, over / vh);                 // News sliding up off the top
+            if (ctaInner) { const rev = slideP > 0.35; ctaInner.style.opacity = rev ? '1' : '0'; ctaInner.style.transform = rev ? 'translateY(0)' : 'translateY(40px)'; }
+            if (ctaWord) { const rev = slideP > 0.55; ctaWord.style.opacity = rev ? '1' : '0'; ctaWord.style.transform = rev ? 'translateY(0)' : 'translateY(35%)'; }
+            const afterNews = over - vh;                            // News fully gone once > 0
+            if (afterNews <= 0) {
+              ctaEl.style.transform = 'none';
+              if (footerEl) { footerEl.style.opacity = '0'; footerEl.style.visibility = 'hidden'; }
+            } else {
+              const p = Math.min(1, afterNews / (vh * 0.9));        // CTA panel peels up — shows top 1/3, footer fills bottom 2/3
+              const lift = p * (vh * 2 / 3);
+              ctaEl.style.transform = 'translateY(' + (-lift).toFixed(1) + 'px) rotate(' + (-p * 9).toFixed(2) + 'deg)';
+              if (footerEl) { footerEl.style.visibility = 'visible'; footerEl.style.opacity = Math.min(1, p * 1.8).toFixed(3); }
+              if (footInner) { const rev = p > 0.2; footInner.style.opacity = rev ? '1' : '0'; footInner.style.transform = rev ? 'translateY(0)' : 'translateY(46px)'; }
+            }
+          }
+        }
+      }
+
+      if (nav && !this._activePage) {
+        if (hit) {
+          nav.style.color = hit.color;
+          nav.style.textShadow = hit.dark ? '0 1px 12px rgba(0,0,0,.35)' : '0 1px 10px rgba(255,255,255,.45)';
+        }
+        if (current < heroH * 0.6) { nav.style.transform = 'translateY(0)'; navHidden = false; }
+        else if (current > lastY + 2 && !navHidden) { nav.style.transform = 'translateY(-140%)'; navHidden = true; }
+        else if (current < lastY - 2 && navHidden) { nav.style.transform = 'translateY(0)'; navHidden = false; }
+        lastY = current;
+      }
+    };
+    this._raf = requestAnimationFrame(loop);
+  }
+
+  initAudio() {
+    const AC = window.AudioContext || window.webkitAudioContext;
+    const ctx = new AC();
+    const master = ctx.createGain(); master.gain.value = 0.0001;
+    master.connect(ctx.destination);
+
+    const delay = ctx.createDelay(); delay.delayTime.value = 0.3;
+    const fb = ctx.createGain(); fb.gain.value = 0.34;
+    const wet = ctx.createGain(); wet.gain.value = 0.4;
+    delay.connect(fb); fb.connect(delay); delay.connect(wet); wet.connect(master);
+
+    const makeVoice = (detune) => {
+      const osc = ctx.createOscillator(); osc.type = 'sawtooth'; osc.detune.value = detune;
+      const vib = ctx.createOscillator(); vib.type = 'sine'; vib.frequency.value = 4.7;
+      const vibG = ctx.createGain(); vibG.gain.value = 3.5; vib.connect(vibG); vibG.connect(osc.detune); vib.start();
+      const vg = ctx.createGain(); vg.gain.value = 0.0001;
+      const mk = (f, q, g) => { const b = ctx.createBiquadFilter(); b.type = 'bandpass'; b.frequency.value = f; b.Q.value = q; const bg = ctx.createGain(); bg.gain.value = g; osc.connect(b); b.connect(bg); bg.connect(vg); return b; };
+      const f1 = mk(340, 8, 1.0);
+      const f2 = mk(900, 10, 0.55);
+      mk(2500, 12, 0.3);
+      vg.connect(master); vg.connect(delay);
+      osc.start();
+      return { osc, vg, f1, f2 };
+    };
+    const voices = [makeVoice(0), makeVoice(7)];
+    this._audio = { ctx, master, voices };
+    this._startChoir();
+  }
+
+  _startChoir() {
+    const { ctx, voices } = this._audio;
+    const notes = [220, 261.63, 293.66, 329.63, 392];
+    const harm = [1, 0.6667];
+    let idx = 0;
+    const phrase = () => {
+      if (!this._audio) return;
+      const t = ctx.currentTime;
+      const base = notes[idx % notes.length]; idx++;
+      voices.forEach((v, i) => {
+        v.osc.frequency.setTargetAtTime(base * harm[i], t, 0.35);
+        v.f1.frequency.setTargetAtTime(300 + Math.random() * 140, t, 1.4);
+        v.f2.frequency.setTargetAtTime(820 + Math.random() * 320, t, 1.4);
+        v.vg.gain.cancelScheduledValues(t);
+        v.vg.gain.setValueAtTime(Math.max(v.vg.gain.value, 0.0001), t);
+        v.vg.gain.linearRampToValueAtTime(0.16, t + 2.4);
+        v.vg.gain.linearRampToValueAtTime(0.0001, t + 6);
+      });
+      this._choirTimer = setTimeout(phrase, 5600);
+    };
+    phrase();
+  }
+
+  toggleSound() {
+    if (!this._audio) this.initAudio();
+    const { ctx, master } = this._audio;
+    if (ctx.state === 'suspended') ctx.resume();
+    this._soundOn = !this._soundOn;
+    const t = ctx.currentTime;
+    master.gain.cancelScheduledValues(t);
+    master.gain.setValueAtTime(master.gain.value, t);
+    master.gain.linearRampToValueAtTime(this._soundOn ? 0.6 : 0.0001, t + 0.7);
+
+    const btn = document.querySelector('[data-sound]');
+    const wave = document.querySelector('[data-sound-wave]');
+    const mutes = document.querySelectorAll('[data-sound-mute]');
+    if (wave) wave.style.opacity = this._soundOn ? '1' : '0';
+    mutes.forEach(m => { m.style.opacity = this._soundOn ? '0' : '1'; });
+    if (btn) btn.style.opacity = this._soundOn ? '1' : '0.85';
+    if (!this._soundOn) document.querySelectorAll('[data-eq] span').forEach(b => { b.style.transform = 'scaleY(0.4)'; });
+  }
+
+  componentWillUnmount() {
+    if (this._choirTimer) clearTimeout(this._choirTimer);
+    if (this._audio && this._audio.ctx) this._audio.ctx.close();
+    if (this._fps) clearInterval(this._fps);
+    if (this._raf) cancelAnimationFrame(this._raf);
+    if (this._introTimer) clearTimeout(this._introTimer);
+    if (this._curtainTimer) clearTimeout(this._curtainTimer);
+    if (this._fpsRaf) cancelAnimationFrame(this._fpsRaf);
+    if (this._letterIvs) this._letterIvs.forEach(id => { clearInterval(id); clearTimeout(id); });
+    if (this._wheel) window.removeEventListener('wheel', this._wheel);
+    if (this._scroll) window.removeEventListener('scroll', this._scroll);
+    if (this._io) this._io.disconnect();
+    if (this._fio2) this._fio2.disconnect();
+    if (this._hlRO) this._hlRO.disconnect();
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="../support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  html { -webkit-font-smoothing: antialiased; }
+  body { margin: 0; font-family: 'Space Grotesk', system-ui, sans-serif; }
+  a { color: inherit; text-decoration: none; }
+</style>
+</helmet>
+
+<div style="background:#f4f3ef;color:#111010;min-height:100vh;">
+  <div style="position:fixed;top:0;left:0;right:0;z-index:10;padding:18px 30px;font-family:'JetBrains Mono',monospace;font-size:12px;opacity:.6;background:linear-gradient(180deg,#f4f3ef,rgba(244,243,239,0));">scroll-driven reveal test — scroll down slowly, then back up</div>
+
+  <div style="height:70vh;display:flex;align-items:center;justify-content:center;font-size:clamp(28px,4vw,52px);font-weight:600;letter-spacing:-0.03em;text-align:center;padding:0 40px;">Scroll down ↓</div>
+
+  <div style="display:grid;gap:14vh;padding:0 clamp(24px,7vw,110px) 60vh;">
+    <sc-for list="{{ items }}" as="p" hint-placeholder-count="3">
+      <div data-reveal style="position:relative;border-radius:14px;overflow:hidden;aspect-ratio:16/9;background:#111010;">
+        <image-slot id="{{ p.slot }}" src="{{ p.img }}" shape="rect" fit="cover" placeholder="{{ p.title }}"></image-slot>
+        <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,14,13,.05),rgba(15,14,13,.5));pointer-events:none;"></div>
+        <h3 style="position:absolute;left:28px;bottom:26px;margin:0;font-size:clamp(26px,4vw,56px);color:#f4f3ef;font-weight:600;letter-spacing:-0.03em;">{{ p.title }}</h3>
+      </div>
+    </sc-for>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:1280,&quot;height&quot;:900}}">
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      items: [
+        { slot: 'demo-1', title: 'The Mountain', img: '../assets/sky-city-ring.jpg' },
+        { slot: 'demo-2', title: 'Here, Tomorrow', img: '../assets/art-nouveau-street.jpg' },
+        { slot: 'demo-3', title: 'Hero', img: '../assets/lantern-balcony-city.jpg' },
+      ],
+    };
+  }
+
+  componentDidMount() {
+    const qa = (s) => Array.from(document.querySelectorAll(s));
+    const els = qa('[data-reveal]').map(el => ({ el, top: 0, h: 0 }));
+    const measure = () => els.forEach(m => { m.top = m.el.offsetTop; m.h = m.el.offsetHeight; });
+    measure();
+    window.addEventListener('resize', measure);
+
+    const ease = (t) => t * t * (3 - 2 * t); // smoothstep
+    els.forEach(m => { m.el.style.willChange = 'transform, opacity'; m.el.style.transformOrigin = '50% 100%'; });
+
+    const loop = () => {
+      const vh = window.innerHeight, y = window.scrollY;
+      els.forEach(m => {
+        // progress 0 → 1 as the block travels from just-entering-bottom to settled/centered
+        const center = m.top + m.h / 2 - y;
+        const raw = (vh - center) / (vh * 0.85);
+        const p = ease(Math.max(0, Math.min(1, raw)));
+        const rise = (1 - p) * 90;      // px — starts lower, rises into place
+        const scale = 0.9 + p * 0.1;    // starts slightly smaller, settles to 1
+        m.el.style.transform = 'translateY(' + rise.toFixed(1) + 'px) scale(' + scale.toFixed(3) + ')';
+        m.el.style.opacity = (0.35 + p * 0.65).toFixed(3);
+      });
+      this._raf = requestAnimationFrame(loop);
+    };
+    this._raf = requestAnimationFrame(loop);
+  }
+
+  componentWillUnmount() {
+    if (this._raf) cancelAnimationFrame(this._raf);
+  }
+}
+</script>
+</body>
+</html>
