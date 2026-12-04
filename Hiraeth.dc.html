@@ -35,6 +35,23 @@
     [data-chrow] { grid-template-columns: 64px minmax(0, 1fr) !important; row-gap: 12px !important; }
     [data-chrow] > span:last-child { grid-column: 2; justify-self: start; }
     [data-newsgrid] { grid-template-columns: minmax(0, 1fr) !important; }
+    #contents, #ch2, #ch3 { padding-top: 72px !important; padding-bottom: 72px !important; }
+    [data-footer] { padding: 60px 20px 16px !important; }
+    [data-foottop] { gap: 22px !important; padding-top: 20px !important; }
+    [data-footcredits] { width: auto !important; height: auto !important; margin: 0 !important; }
+    [data-footcredits] p { font-size: 19px !important; }
+    [data-footcols] { display: grid !important; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px !important; width: 100%; }
+    [data-footcols] p, [data-footcols] ul { font-size: 13px !important; }
+    [data-footcols] ul { gap: 5px !important; }
+    [data-footbar] { margin-top: 22px !important; padding-top: 14px !important; }
+  }
+  @media (max-width: 760px) and (max-height: 720px) {
+    [data-footer] { padding-bottom: 10px !important; }
+    [data-foottop] { gap: 14px !important; padding-top: 14px !important; }
+    [data-footcredits] p { font-size: 15px !important; }
+    [data-footcols] p, [data-footcols] ul { font-size: 12px !important; line-height: 1.45 !important; }
+    [data-footcols] ul { gap: 2px !important; margin-top: 8px !important; }
+    [data-footbar] { margin-top: 14px !important; padding-top: 10px !important; gap: 4px !important; }
   }
 </style>
 </helmet>
@@ -289,12 +306,12 @@
   <!-- ============ FOOTER / CONTACT ============ -->
   <footer id="contact" data-footer="" data-dark="" data-screen-label="Footer" style="position:fixed;top:0;left:0;right:0;z-index:0;height:100vh;box-sizing:border-box;background:#111010;color:#f4f3ef;padding:80px clamp(24px,6vw,96px) 30px;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;opacity:0;visibility:hidden;transition:opacity .5s ease;">
     <div data-footinner="" style="transform:translateY(46px);opacity:0;transition:transform 1s cubic-bezier(.16,1,.3,1),opacity 1s;">
-      <div style="display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:40px;border-top:2px dotted rgba(244,243,239,.3);padding-top:30px;">
-        <div style="align-self: flex-start; width: 377px; height: 152px; position: static; margin-top: 50px; margin-bottom: 50px">
+      <div data-foottop="" style="display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:40px;border-top:2px dotted rgba(244,243,239,.3);padding-top:30px;">
+        <div data-footcredits="" style="align-self: flex-start; width: 377px; height: 152px; position: static; margin-top: 50px; margin-bottom: 50px">
           <span style="font-family:'JetBrains Mono',monospace;font-size:12px;opacity:.5;">/ Credits</span>
           <p style="margin:12px 0 0;font-size:clamp(20px,2.4vw,34px);letter-spacing:-0.01em;line-height:1.15;">Words by [Author]<br><span style="opacity:.6;">*/* Pictures by [Illustrator]</span></p>
         </div>
-        <div style="display:flex;gap:clamp(40px,5vw,80px);flex-wrap:wrap;">
+        <div data-footcols="" style="display:flex;gap:clamp(40px,5vw,80px);flex-wrap:wrap;">
           <div>
             <span style="font-family:'JetBrains Mono',monospace;font-size:12px;opacity:.5;">/ The book</span>
             <p style="margin:12px 0 0;font-size:15px;line-height:1.6;opacity:.85;">Twelve chapters<br>Thirty-six plates<br>Read online, free</p>
@@ -318,7 +335,7 @@
         </div>
       </div>
 
-      <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;padding:20px 0 6px;border-top:1px solid rgba(244,243,239,.15);margin-top:clamp(40px,7vw,90px);font-family:'JetBrains Mono',monospace;font-size:11px;opacity:.55;">
+      <div data-footbar="" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;padding:20px 0 6px;border-top:1px solid rgba(244,243,239,.15);margin-top:clamp(40px,7vw,90px);font-family:'JetBrains Mono',monospace;font-size:11px;opacity:.55;">
         <span>© HIRAETH: ETERNAL LONGING 2026</span>
         <span>*/* An illustrated web story</span>
         <a href="#top">Back to top ↑</a>
@@ -913,7 +930,8 @@ class Component extends DCLogic {
           const rTop = top - current, rBot = rTop + h;
           if (peel) {
             let p = 0;
-            if (rTop < 0 && rBot > 0) p = Math.min(1, -rTop / (vh * 0.9));
+            // tall sections (phones) only start tilting once their bottom is in view, not as soon as their top passes
+            if (rTop < 0 && rBot > 0) p = Math.max(0, Math.min(1, Math.min(-rTop, vh - rBot) / (vh * 0.9)));
             else if (rBot <= 0) p = 1;
             if (p > 0.001) {
               el.style.transformOrigin = 'center bottom';
