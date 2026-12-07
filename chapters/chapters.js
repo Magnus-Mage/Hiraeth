@@ -3,8 +3,8 @@ window.HIRAETH_CHAPTERS = [
  {
   "title": "Absence",
   "status": "Out now",
-  "line": "The sea takes Harrow Point, and Mara keeps the lamp alone.",
-  "img": "assets/sky-city-ring.jpg",
+  "line": "The Prologue.",
+  "img": "assets/the-rue-montorgueil-in-paris.jpg",
   "blocks": [
    {
     "t": "quote",
