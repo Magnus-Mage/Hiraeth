@@ -2,80 +2,82 @@
 
 > Un oracle vous tente, âme absente ?
 
-By noon, the narrow cobblestones of Rue Montorgueil were packed with a lively crowd of locals and tourists weaving between outdoor café tables and fresh produce stalls. Between these tightly packed stalls sat a peddler, stroking his hands over a deck of cards.
+By noon, Rue Montorgueil was a river of bodies. Locals and tourists pressed shoulder to shoulder between café terraces and produce stalls, and the wet cobblestones swallowed the sound of their footsteps. Somewhere a vendor was calling out prices, but it all seemed oddly far away.
 
-Their eyes met. The boy, confused, looked around him, finding no one else paying attention to the peddler's words.
+Between two stalls, where the light didn't quite reach, sat a peddler, his hands moving over a deck of cards the way you might stroke something that could bite.
+
+The boy's eyes met his, and the noise thinned.
+
+The old man was not looking at the crowd. He was looking at him.
 
 "Oui, mon ami égaré."
 
-The boy walked to the side through the crowd, meeting the peddler, who was rearranging the cards in his rugged hands. His unkempt white beard, shabby clothes and old, heavy voice made him seem no less than 50 years old.
+It was said softly, yet it carried. The boy glanced around. Not a single head turned. No one had heard.
 
-From a closer look, the boy could make out the cards between the peddler's palms.
+He found himself walking toward the stall anyway, sidestepping through the crowd as if pulled by a thread. Up close, the peddler was a ruin of a man: unkempt white beard, shabby clothes, a voice old and heavy yet shaking. Fifty at the very least. Perhaps far more.
 
-Tarot de Marseille.
+The cards moved between his rugged hands without a sound.
 
-Famous French tarot cards for oracle and divination. 
+**Tarot de Marseille**. 
 
-The peddler kept shuffling them between his hands.
+The boy knew them from his coursework, the old French deck, a tool of oracles. The peddler kept shuffling.
 
-"Une petite divination vous tente, âme absente ? Ce sera rapide… Après tout, je ne vous volerai pas le précieux temps qu'il vous reste," his voice shaking as he proposed it to the boy.
+"Une petite divination vous tente, âme absente ? Ce sera rapide… Après tout, je ne vous volerai pas le précieux temps qu'il vous reste," the peddler said, his voice trembling.
 
-The boy was sweating. He was indeed in a hurry: he had to go back and meet his club members from the musical with the violin of a senior who had left it at their dorm.
+The boy was sweating. He was indeed in a hurry: he had to go back and meet his club members from the musical with a violin of a senior who had left it at their dorm. But something kept dragging him toward this stranger, a sense of familiarity he couldn't place. 
 
-But a nerve kept pulling him into this strange encounter. A sense of familiarity loomed over his mind as he watched the cards and the old face of the peddler.
+He knew that face.
 
-"Oui," he replied in short.
+"Oui," he said.
 
 The peddler stopped shuffling and smiled. "Je savais bien que cela vous intéresserait."
 
-He then took the cards and spread them onto the cobblestones beneath him. The cards were perfectly aligned.
+He spread the cards across the cobblestones in a single sweep, perfectly aligned, as if the stones had been cut to hold them.
 
-"Tirez trois cartes, l'une après l'autre, et elles vous révéleront votre destin, âme absente.", the peddler asked for the boy to choose a card.
+"Tirez trois cartes, l'une après l'autre, et elles vous révéleront votre destin, âme absente."
 
-The boy picked one up and turned it over.
+Again he called the boy "The Absent One". The boy's fingers hovered, then chose. He turned the first card.
 
-World (XXI / Le Monde), one of the major arcana cards.
+Le Monde. The World, XXI.
 
-Le Monde, à l'endroit : la carte de l'accomplissement, du cycle enfin bouclé…" The peddler looked into the boy's eyes. "Mais il y a quelque chose d'étrange ici… Vite, tirez-en une autre !"
+"Le Monde, à l'endroit : la carte de l'accomplissement, du cycle enfin bouclé…" The peddler's eyes lifted to the boy's. The smile was gone. "Mais il y a quelque chose d'étrange ici… Vite, tirez-en une autre !"
 
-His rushed urgency in asking for another card spooked the boy, but after taking a breath, he drew another from the cards laid out on the street.
+The urgency in his voice made the boy's skin crawl. He drew a breath, then drew a second card.
 
-Death (XIII / La Mort), in the advice position: the card of trust, suggesting that death will help you instead.
+La Mort. Death, XIII, in the position of advice. A card of trust, of endings that serve you.
 
-The peddler looked confused, but he continued in his heavy voice.
+The peddler's face creased with confusion, as if the card had spoken out of turn. But he continued in his heavy voice.
 
 "La Mort sera votre guide. Avec le Monde, elle vous mènera jusqu'à votre but."
 
-He did not ask the boy for a third card and started muttering to himself.
+He didn't ask for a third card. He had started muttering to himself.
 
-In a hurry, the boy took out the third card: the 10 of Coins, upright.
+The boy took the third card himself and turned it over: the 10 of Coins, upright.
 
-"Ahh…" the peddler sighed in relief.
+"Ahh…" The peddler sighed.
 
-"Un voyage vers soi-même, à travers un cycle d'accomplissement, où la Mort elle-même aidera l'âme absente à retrouver le chemin du foyer !" the peddler finally shouted, delivering the last words of his oracle.
+"Un voyage vers soi-même, à travers un cycle d'accomplissement, où la Mort elle-même aidera l'âme absente à retrouver le chemin du foyer !" he cried, delivering the last words of his oracle.
 
 "Homecoming," the boy whispered.
 
-"Oh, go somewhere else, you twit! Again with your card games," the street vendor from the next stall shouted at the peddler.
+The silence that followed was too complete. Then the street rushed back in, all at once.
 
-The peddler grumbled and started to gather his cards. He looked up at the boy for a brief moment, smiling, and then snatched the 10 of Coins still in the boy's hands.
+"Oh, go somewhere else, you twit! Again with your card games!" The vendor from the next stall was glaring at the peddler.
 
-"Don't listen to that idiot, boy. He just arrived here and has no credibility in his divine tellings," the vendor told him.
+The peddler grumbled and began to gather his cards. He looked up at the boy for one brief moment, smiling, and then snatched the 10 of Coins out of the boy's hand. The boy had not realized he was still holding it.
 
-The peddler, still grumbling, walked away from the boy and into the crowd of Rue Montorgueil. The boy could still see his silhouette until he disappeared among the people.
+"Don't listen to that idiot, boy," the vendor said. "He only just arrived here. He has no credibility in his divine tellings."
 
-Homecoming, the boy wondered.
+Only just arrived. The boy watched the old man shuffle into the crowd, still grumbling. He kept the silhouette in sight until the crowd closed over it, and it was as if the old man had never been there at all.
 
-He had indeed been away from home for a very long time, and the world had changed over the years.
+Homecoming.
 
-France had been lucky enough not to be pulled into the chaos, and had stayed much more peaceful. Yet that did not mean his own life was as peaceful as the country's.
+He had been away from home for a very long time. The world had changed in that time. France had been spared the worst of the chaos, a quiet country in a restless world, but quiet was not the same as peaceful, and his own life had never matched the country's.
 
-He had left home some time back, after an argument with his parents about his future, and had not gone back in over a year. At just 19, he had finally joined a university to pursue a degree in Art History and Archaeology, paying for it with money from menial jobs here and there.
+He had left after an argument about his future, and he had not gone back in over a year. At nineteen he had finally enrolled to study Art History and Archaeology, paying for it with menial jobs here and there, one night shift after another.
 
-Just yesterday, after he had gone on not returning his parents' calls, he had received a letter from them, along with a picture of his extended family: his parents, cousins, uncles and aunts, all gathered for his grandmother's 100th birthday.
+Yesterday a letter had arrived from his parents, after weeks of calls he hadn't answered. Inside was a photograph: his parents, his cousins, his uncles and aunts, and at the center, his grandmother, gathered for her hundredth birthday.
 
-The letter was still tucked away in his pocket, unopened. He feared that after so long spent struggling and lonely, he would give in after reading it and move back to his home city.
+The letter was still in his pocket, unopened. He was afraid that if he read it, after so much struggle and so much loneliness, he would give in and go home.
 
-A passerby stumbled against him, pulling him out of his thoughts and back to reality.
-
-He was already running late for the club meeting, and the little diversion had made it worse.
+Someone stumbled against his shoulder, and the street came back around him, loud and ordinary. He was already late for the club.
