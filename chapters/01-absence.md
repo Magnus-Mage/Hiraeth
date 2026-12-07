@@ -20,7 +20,7 @@ Famous French tarot cards for oracle and divination. The peddler kept shuffling 
 
 The boy was sweating. He was indeed in a hurry: he had to go back and meet his club members from the musical with the violin of a senior who had left it at their dorm.
 
-But a nerve kept pulling him into this strange encounter with this stranger. A sense of familiarity loomed over his mind as he watched the cards and the old face of the peddler.
+But a nerve kept pulling him into this strange encounter. A sense of familiarity loomed over his mind as he watched the cards and the old face of the peddler.
 
 "Oui," he replied in short.
 
@@ -28,7 +28,7 @@ The peddler stopped shuffling and smiled. "Je savais bien que cela vous intéres
 
 He then took the cards and spread them onto the cobblestones beneath him. The cards were perfectly aligned.
 
-"Tirez trois cartes, l'une après l'autre, et elles vous révéleront votre destin, âme absente."
+"Tirez trois cartes, l'une après l'autre, et elles vous révéleront votre destin, âme absente.", the peddler asked for the boy to choose a card.
 
 The boy picked one up and turned it over.
 
