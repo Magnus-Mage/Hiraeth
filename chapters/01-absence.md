@@ -1,6 +1,14 @@
 # Absence
 
-A sea to the west took Harrow Point one street at a time. First the harbour, then the chapel, then the long row of houses where the fishermen had lived. By the winter Mara turned eleven, only the lighthouse stood above the water.
+> Un oracle, à défaut d'en avoir un ?
+
+By noon, the narrow cobblestones of Rue Montorgueil were packed with lively crowd of locals and tourists weaving between outdoor café tables and fresh produce tables. Between this tightly packed stalls sat a peddler stroking his hands on a deck of cards.
+
+Both their eyes met. The boy confused, looked around him, finding no one else paying attention to the peddler's words.
+
+" Oui, mon ami égaré. "
+
+The boy walked to the side through the crowd, meeting the peddler rearranging the cards in his rugged hands. His unkempt white beard, shabby clothes and old heavy voice made him no less than 50 years old.
 
 ![Plate 01 */* Harrow Point](assets/waterfall-canyon.jpg)
 
