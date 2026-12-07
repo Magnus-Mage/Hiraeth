@@ -48,7 +48,7 @@ window.HIRAETH_CHAPTERS = [
    },
    {
     "t": "p",
-    "text": "But a nerve kept pulling him into this strange encounter with this stranger. A sense of familiarity loomed over his mind as he watched the cards and the old face of the peddler."
+    "text": "But a nerve kept pulling him into this strange encounter. A sense of familiarity loomed over his mind as he watched the cards and the old face of the peddler."
    },
    {
     "t": "p",
@@ -64,7 +64,7 @@ window.HIRAETH_CHAPTERS = [
    },
    {
     "t": "p",
-    "text": "\"Tirez trois cartes, l'une après l'autre, et elles vous révéleront votre destin, âme absente.\""
+    "text": "\"Tirez trois cartes, l'une après l'autre, et elles vous révéleront votre destin, âme absente.\", the peddler asked for the boy to choose a card."
    },
    {
     "t": "p",
