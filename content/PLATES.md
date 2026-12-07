@@ -10,6 +10,6 @@ Edit this table, then run `python3 tools/build.py` (or just push to GitHub and t
 
 | Title          | Image                          | Tag   | Size        | Crop        |
 |----------------|--------------------------------|-------|-------------|-------------|
-| Harrow Point   | assets/sky-city-ring.jpg       | Plate | 1920 × 1080 | 1251 × 729  |
+| Harrow Point   | assets/the-rue-montorgueil-in-paris.jpg      | Plate | 600 × 848 | 600 × 848  |
 | The Last House | assets/art-nouveau-street.jpg  | Plate | 2048 × 1152 | 1780 × 1000 |
 | The Lamp       | assets/lantern-balcony-city.jpg | Plate | 3840 × 2160 | 2560 × 1440 |
