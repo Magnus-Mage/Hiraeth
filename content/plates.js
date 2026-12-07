@@ -2,10 +2,10 @@
 window.HIRAETH_PLATES = [
  {
   "title": "Harrow Point",
-  "img": "assets/sky-city-ring.jpg",
+  "img": "assets/the-rue-montorgueil-in-paris.jpg",
   "tag": "Plate",
-  "dims": "1920 × 1080",
-  "cropdims": "1251 × 729"
+  "dims": "600 × 848",
+  "cropdims": "600 × 848"
  },
  {
   "title": "The Last House",
