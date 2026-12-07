@@ -19,8 +19,11 @@ rendered by the bundled `support.js` runtime. Chapter text lives in plain Markdo
 │   ├── 03-memory.md
 │   ├── TEMPLATE.md            # Copy this to start a new chapter
 │   └── chapters.js            # Generated from the above (don't edit)
+├── content/
+│   ├── PLATES.md              # ← The home page plates (Volume 1). Edit this to change them
+│   └── plates.js              # Generated from PLATES.md (don't edit)
 ├── components.js              # Generated: FramedMedia bundled so pages open from disk
-├── tools/build.py             # Regenerates the two generated files
+├── tools/build.py             # Regenerates the generated files
 ├── support.js                 # Page runtime (generated, do not hand-edit)
 ├── image-slot.js              # Image slot web component
 ├── vendor/                    # React 18.3.1, bundled so the site works offline
@@ -49,6 +52,11 @@ the text falls back to system fonts.
 
 Pushing to GitHub? If the workflow in `.github/workflows/` is enabled, step 3 runs for you
 on every push, so you can even add chapters from the github.com editor.
+
+## Changing the home page plates
+
+Edit the table in `content/PLATES.md` (title, image, label), then run `python3 tools/build.py`
+or push to GitHub and let the Action rebuild. Add or delete rows to add or remove plates.
 
 ### Writing chapter text
 

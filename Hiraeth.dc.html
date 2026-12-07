@@ -7,6 +7,7 @@
 <script src="./vendor/react-dom.production.min.js"></script>
 <script src="./components.js"></script>
 <script src="./chapters/chapters.js"></script>
+<script src="./content/plates.js"></script>
 <script src="./support.js"></script>
 </head>
 <body>
@@ -113,7 +114,7 @@
         <h2 data-clip="" style="margin:14px 0 0;font-size:clamp(44px,8vw,120px);font-weight:600;letter-spacing:-0.04em;line-height:.9;">Absence</h2>
       </div>
       <div style="display:flex;gap:12px;font-family:'JetBrains Mono',monospace;font-size:13px;" data-reveal="">
-        <a href="#top" class="pill" style="border:1px solid rgba(17,16,16,.25);border-radius:999px;padding:11px 20px;transition:all .3s;">Plates [ 01 — 03 ]</a>
+        <a href="#top" class="pill" style="border:1px solid rgba(17,16,16,.25);border-radius:999px;padding:11px 20px;transition:all .3s;">Plates [ {{ platesRange }} ]</a>
         <a href="#ch2" class="pill" style="border:1px solid rgba(17,16,16,.25);border-radius:999px;padding:11px 20px;transition:all .3s;">Skip to Characters</a>
       </div>
     </div>
@@ -407,11 +408,18 @@ class Component extends DCLogic {
       { key: 'art', label: 'The Art', tag: 'all thirty-six plates', bg: '#224193', fg: '#f4f3ef', body: 'Every illustration from the book, in order, with notes from the illustrator.', slot: 'story-page-art', img: 'assets/sky-city-ring.jpg' },
       { key: 'about', label: 'About', tag: 'the book', bg: '#0D9394', fg: '#f4f3ef', body: 'Hiraeth: Eternal Longing is a twelve-chapter illustrated story, published one chapter at a time.', slot: 'story-page-about', img: 'assets/lantern-balcony-city.jpg' },
     ];
-    const projects = [
+    // Plates come from content/PLATES.md (built into content/plates.js). This list is only a fallback.
+    const projectsFallback = [
       { slot: 'story-plate-1', index: '01 — 03', tag: 'Plate', title: 'Harrow Point', placeholder: 'Plate 01', img: 'assets/sky-city-ring.jpg', dims: '1920 × 1080', cropdims: '1251 × 729' },
       { slot: 'story-plate-2', index: '02 — 03', tag: 'Plate', title: 'The Last House', placeholder: 'Plate 02', img: 'assets/art-nouveau-street.jpg', dims: '2048 × 1152', cropdims: '1780 × 1000' },
       { slot: 'story-plate-3', index: '03 — 03', tag: 'Plate', title: 'The Lamp', placeholder: 'Plate 03', img: 'assets/lantern-balcony-city.jpg', dims: '3840 × 2160', cropdims: '2560 × 1440' },
     ];
+    const pad2 = (n) => String(n).padStart(2, '0');
+    const plateSrc = Array.isArray(window.HIRAETH_PLATES) && window.HIRAETH_PLATES.length ? window.HIRAETH_PLATES : null;
+    const projects = plateSrc
+      ? plateSrc.map((pl, i) => ({ slot: 'volume-plate-' + (i + 1), index: pad2(i + 1) + ' — ' + pad2(plateSrc.length), tag: pl.tag, title: pl.title, placeholder: 'Plate ' + pad2(i + 1), img: pl.img, dims: pl.dims, cropdims: pl.cropdims }))
+      : projectsFallback;
+    const platesRange = '01 — ' + pad2(projects.length);
     const awards = [
       { name: 'Mara', year: 'the keeper', desc: 'Eleven years old. Climbs the hundred and nine steps every evening to light a lamp no ship will see.' },
       { name: 'Grandfather Ives', year: 'the old keeper', desc: 'Kept the light for forty years. His hands shake now, but he still knows every sound the sea makes.' },
@@ -464,7 +472,7 @@ class Component extends DCLogic {
     const run = (arr, dim) => React.createElement('span', { style: { display: 'inline-flex' } }, arr.map(t => chip(t, dim)));
 
     return {
-      navItems, subpages, projects, awards, quotes, news, socials, chapters, chTotal, outCount,
+      platesRange, navItems, subpages, projects, awards, quotes, news, socials, chapters, chTotal, outCount,
       pressA: run(press, false),
       clientsA: run(clients1, true),
       clientsB: run(clients2, true),
