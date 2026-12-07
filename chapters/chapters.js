@@ -28,8 +28,8 @@ window.HIRAETH_CHAPTERS = [
    },
    {
     "t": "plate",
-    "caption": "Plate 01 */* Harrow Point",
-    "img": "assets/waterfall-canyon.jpg"
+    "caption": "Plate 01 */* Prologue",
+    "img": "assets/the-rue-montorgueil-in-paris.jpg"
    },
    {
     "t": "p",
