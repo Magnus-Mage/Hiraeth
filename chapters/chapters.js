@@ -315,17 +315,80 @@ window.HIRAETH_CHAPTERS = [
   "img": "assets/airship-cliffside.jpg",
   "blocks": [
    {
+    "t": "quote",
+    "text": "Nothing in life is to be feared, it is only to be understood — Marie Curie"
+   },
+   {
     "t": "lead",
-    "text": "On the sixty-fourth step there was a window, and through it Mara could see the old town under the water, its roofs pale as fish bellies when the moon was out."
+    "text": "Nothing made sense."
    },
    {
     "t": "p",
-    "text": "One night a light moved down there. Small and green, swinging slowly, the way a lantern swings when someone is carrying it."
+    "text": "The pain in his head. The colors of the landscape, too vivid to be real."
    },
    {
-    "t": "plate",
-    "caption": "Plate 02 */* The sixty-fourth step",
-    "img": "assets/art-nouveau-street.jpg"
+    "t": "p",
+    "text": "The violin in his hands, broken. The blood. The cold that crept through him even though the air was warm. The sun, which had not moved from its place in the sky in two hours."
+   },
+   {
+    "t": "p",
+    "text": "He took out his phone and checked the time again. Three hours since he had opened his eyes."
+   },
+   {
+    "t": "p",
+    "text": "The battery was nearly dead. It was probably the only piece of technology for miles, and it was useless. No signal. He kept hoping anyway."
+   },
+   {
+    "t": "p",
+    "text": "For two hours he had walked toward the hill ahead of him, and for two hours it had refused to come closer. At last he stopped and sat down on a lump protruding from the ground. It was soft."
+   },
+   {
+    "t": "p",
+    "text": "\"Can't go on like this,\" he said aloud."
+   },
+   {
+    "t": "p",
+    "text": "He had no idea where he was. But he knew that panic would cost him more than soggy clothes."
+   },
+   {
+    "t": "p",
+    "text": "He had sat through survival classes in school, and again in the early seminars at university."
+   },
+   {
+    "t": "p",
+    "text": "Move quietly. Find high ground. Look for a camp, or a hunter on a mission. If you find nothing, find shelter, away from anything that can kill you. The world had changed, and those lessons were now offered to anyone who couldn't fight the change. He ran back through everything he had heard about the anomalies, the history chapters, the news, and searched for something that matched."
+   },
+   {
+    "t": "p",
+    "text": "Nothing did."
+   },
+   {
+    "t": "p",
+    "text": "He was in a crater, its ground made of something flesh-like that he refused to look at too closely, with puddles of something blood-like all around. And above it all, the sky. He did not know this sky."
+   },
+   {
+    "t": "p",
+    "text": "He slid the violin off his back. It was broken. He could not remember when, or how. There was no point carrying it farther. Surely his senior would not value a violin over his junior's life."
+   },
+   {
+    "t": "p",
+    "text": "The hill, then. He switched off the phone to save what was left. Anything that might be useful had to be saved."
+   },
+   {
+    "t": "p",
+    "text": "He pulled the broken neck from the violin, just in case, and pocketed two of its strings. He rinsed his socks in the nearest puddle, then wrung them out and tucked them away. Then he went through his pockets."
+   },
+   {
+    "t": "p",
+    "text": "The photograph had survived, sealed in its protective coating. The letter had not. The ink had bled off the page, and not one word could be made out."
+   },
+   {
+    "t": "p",
+    "text": "He stood holding the blank paper for a long time."
+   },
+   {
+    "t": "p",
+    "text": "The boy felt hollow. He would never know what it said, and regret swept through him."
    }
   ]
  },
