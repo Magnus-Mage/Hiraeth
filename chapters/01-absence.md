@@ -81,3 +81,71 @@ Yesterday a letter had arrived from his parents, after weeks of calls he hadn't 
 The letter was still in his pocket, unopened. He was afraid that if he read it, after so much struggle and so much loneliness, he would give in and go home.
 
 Someone stumbled against his shoulder, and the street came back around him, loud and ordinary. He was already late for the club.
+
+He ran. 
+
+Past the bustling crowd, past the vendors calling out to the tourists, past the famous Stohrer bakery with its gilded window, past the hotels and the restaurants, until the noise of Rue Montorgueil fell away behind him. The boy slowed only when he reached the dorm.
+
+He already had the key to the senior's room. 
+
+In, fetch the violin, out. Nothing more.
+
+His hand was on the door when he felt it: the weight of being watched. It came from the far end of the alley, where the shadows had gathered although the sun was high. 
+
+He turned. Nothing. 
+
+A cat, a stack of crates, an empty stretch of wall.
+
+Nerves, he told himself. He had been on edge ever since the old man's cards. His hand slid into his pocket without his meaning it to and found the letter and the photograph. Still there. Still unopened.
+
+He took a slow breath and went inside.
+
+The stairwell smelled of damp stone and old cigarettes. On the third floor, the door to the senior's room opened with a click sound. The violin was lying on the couch, in plain view from the doorway.
+
+He picked it up and started back down.
+
+Halfway down the stairs, his head grew heavy. The air thickened, and each step took more effort than the last, as if the stairs were rising to meet him. His legs turned to lead. The walls tilted, then swayed.
+
+Heatstroke? he wondered. It was the only explanation that made sense. He reached out to sit down, but his foot found nothing, and the stairwell slid sideways.
+
+He slipped and pitched headfirst toward the railing.
+
+*Bang*
+
+Somewhere far above him, he thought he heard a pack of cards being shuffled. 
+
+Then the dark came, and he lost consciousness.
+
+---
+
+Damp. Wet.
+
+The words came first, before any thought, rising slowly out of the stillness.
+
+Water. His hands could feel it, thick and murky, and the ground beneath him was soft and moist, giving way under his weight like something that had not decided to be ground yet. His head throbbed. He tried to open his eyes, and the pain pushed back.
+
+Then the smell reached him. It was a burning smell, a foul one, like a butcher's shop where the meat had gone bad and someone had set it alight to hide it.
+
+He tried again. A red haze bled into his vision, blurred and swaying. Dark red, moving like water. Like blood.
+
+The boy jerked upright, forcing himself onto his feet as fast as he could. His vision was still swimming. He was standing in a puddle, a dark red one, and the soft ground sucked at his shoes. The sky was open, but it felt like night, or maybe dusk. He couldn't tell.
+
+At last his eyes steadied, and he understood where he was standing.
+
+A pit. It was so wide it was almost a small valley, and the land around it was dark red, shot through with purple, orange and blue, gleaming like wet paint in water. The pit was filled with dark red liquid. He had spent enough time in restaurant kitchens, apprenticing under a chef and breaking down fish and chicken, to know what it was. It was not colored water. It was blood.
+
+Whose?
+
+He didn't need the answer to that yet.
+
+Above him the sky felt wrong: distant, hazy, with a few faint lights that might have been stars. The largest of them was the worst. A sun, or something like one, hung over everything. It was bright red, and from where he stood he could make out the details of its surface, a slow churning, as if it were looking back.
+
+The boy turned in a slow circle, confused, the pain in his head still pulsing.
+
+He slapped himself twice across the face. It hurt exactly as much as his head did. Not a dream, then. He reached behind him and found the violin still strapped to his back, and the letter and the photograph still in his pocket, soaked through.
+
+"Wherever this is..."
+
+He stood in that puddle for five minutes, and tried a few more times to wake himself from the nightmare. Nothing changed. Finally he reached a conclusion.
+
+"...This isn't France, all right."
