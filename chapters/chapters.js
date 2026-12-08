@@ -169,6 +169,142 @@ window.HIRAETH_CHAPTERS = [
    {
     "t": "p",
     "text": "Someone stumbled against his shoulder, and the street came back around him, loud and ordinary. He was already late for the club."
+   },
+   {
+    "t": "p",
+    "text": "He ran."
+   },
+   {
+    "t": "p",
+    "text": "Past the bustling crowd, past the vendors calling out to the tourists, past the famous Stohrer bakery with its gilded window, past the hotels and the restaurants, until the noise of Rue Montorgueil fell away behind him. The boy slowed only when he reached the dorm."
+   },
+   {
+    "t": "p",
+    "text": "He already had the key to the senior's room."
+   },
+   {
+    "t": "p",
+    "text": "In, fetch the violin, out. Nothing more."
+   },
+   {
+    "t": "p",
+    "text": "His hand was on the door when he felt it: the weight of being watched. It came from the far end of the alley, where the shadows had gathered although the sun was high."
+   },
+   {
+    "t": "p",
+    "text": "He turned. Nothing."
+   },
+   {
+    "t": "p",
+    "text": "A cat, a stack of crates, an empty stretch of wall."
+   },
+   {
+    "t": "p",
+    "text": "Nerves, he told himself. He had been on edge ever since the old man's cards. His hand slid into his pocket without his meaning it to and found the letter and the photograph. Still there. Still unopened."
+   },
+   {
+    "t": "p",
+    "text": "He took a slow breath and went inside."
+   },
+   {
+    "t": "p",
+    "text": "The stairwell smelled of damp stone and old cigarettes. On the third floor, the door to the senior's room opened with a click sound. The violin was lying on the couch, in plain view from the doorway."
+   },
+   {
+    "t": "p",
+    "text": "He picked it up and started back down."
+   },
+   {
+    "t": "p",
+    "text": "Halfway down the stairs, his head grew heavy. The air thickened, and each step took more effort than the last, as if the stairs were rising to meet him. His legs turned to lead. The walls tilted, then swayed."
+   },
+   {
+    "t": "p",
+    "text": "Heatstroke? he wondered. It was the only explanation that made sense. He reached out to sit down, but his foot found nothing, and the stairwell slid sideways."
+   },
+   {
+    "t": "p",
+    "text": "He slipped and pitched headfirst toward the railing."
+   },
+   {
+    "t": "p",
+    "text": "Bang"
+   },
+   {
+    "t": "p",
+    "text": "Somewhere far above him, he thought he heard a pack of cards being shuffled."
+   },
+   {
+    "t": "p",
+    "text": "Then the dark came, and he lost consciousness."
+   },
+   {
+    "t": "p",
+    "text": "---"
+   },
+   {
+    "t": "p",
+    "text": "Damp. Wet."
+   },
+   {
+    "t": "p",
+    "text": "The words came first, before any thought, rising slowly out of the stillness."
+   },
+   {
+    "t": "p",
+    "text": "Water. His hands could feel it, thick and murky, and the ground beneath him was soft and moist, giving way under his weight like something that had not decided to be ground yet. His head throbbed. He tried to open his eyes, and the pain pushed back."
+   },
+   {
+    "t": "p",
+    "text": "Then the smell reached him. It was a burning smell, a foul one, like a butcher's shop where the meat had gone bad and someone had set it alight to hide it."
+   },
+   {
+    "t": "p",
+    "text": "He tried again. A red haze bled into his vision, blurred and swaying. Dark red, moving like water. Like blood."
+   },
+   {
+    "t": "p",
+    "text": "The boy jerked upright, forcing himself onto his feet as fast as he could. His vision was still swimming. He was standing in a puddle, a dark red one, and the soft ground sucked at his shoes. The sky was open, but it felt like night, or maybe dusk. He couldn't tell."
+   },
+   {
+    "t": "p",
+    "text": "At last his eyes steadied, and he understood where he was standing."
+   },
+   {
+    "t": "p",
+    "text": "A pit. It was so wide it was almost a small valley, and the land around it was dark red, shot through with purple, orange and blue, gleaming like wet paint in water. The pit was filled with dark red liquid. He had spent enough time in restaurant kitchens, apprenticing under a chef and breaking down fish and chicken, to know what it was. It was not colored water. It was blood."
+   },
+   {
+    "t": "p",
+    "text": "Whose?"
+   },
+   {
+    "t": "p",
+    "text": "He didn't need the answer to that yet."
+   },
+   {
+    "t": "p",
+    "text": "Above him the sky felt wrong: distant, hazy, with a few faint lights that might have been stars. The largest of them was the worst. A sun, or something like one, hung over everything. It was bright red, and from where he stood he could make out the details of its surface, a slow churning, as if it were looking back."
+   },
+   {
+    "t": "p",
+    "text": "The boy turned in a slow circle, confused, the pain in his head still pulsing."
+   },
+   {
+    "t": "p",
+    "text": "He slapped himself twice across the face. It hurt exactly as much as his head did. Not a dream, then. He reached behind him and found the violin still strapped to his back, and the letter and the photograph still in his pocket, soaked through."
+   },
+   {
+    "t": "p",
+    "text": "\"Wherever this is...\""
+   },
+   {
+    "t": "p",
+    "text": "He stood in that puddle for five minutes, and tried a few more times to wake himself from the nightmare. Nothing changed. Finally he reached a conclusion."
+   },
+   {
+    "t": "p",
+    "text": "\"...This isn't France, all right.\""
    }
   ]
  },
