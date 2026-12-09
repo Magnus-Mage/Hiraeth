@@ -389,6 +389,30 @@ window.HIRAETH_CHAPTERS = [
    {
     "t": "p",
     "text": "The boy felt hollow. He would never know what it said, and regret swept through him."
+   },
+   {
+    "t": "p",
+    "text": "He put the photograph back into his pocket. The letter was already ruined, so he left it beside the violin and started toward the hill again."
+   },
+   {
+    "t": "p",
+    "text": "It was another two hours of walking, by his estimate, and the terrain grew rockier and more uneven. Sometimes he had to climb over lumps of protruding ground to keep going."
+   },
+   {
+    "t": "p",
+    "text": "He was about to take another break when he saw something that wasn't red."
+   },
+   {
+    "t": "p",
+    "text": "Smoke. A thin line of it rose from the ground into the vast sky, somewhere ahead of him."
+   },
+   {
+    "t": "p",
+    "text": "The boy felt a flicker of relief, but he also braced himself for something other than help."
+   },
+   {
+    "t": "p",
+    "text": "Without hurrying, he walked toward the smoke. After another hour, he could make out the top of the rise where it was coming from. A few minutes later he finally saw huts. They were built of some brown material, but they were clearly structures like old medieval human huts. Some were two stories tall, and some were wider than the others. Together they made a small town, enclosed by a fence."
    }
   ]
  },
