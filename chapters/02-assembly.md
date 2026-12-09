@@ -38,3 +38,17 @@ The photograph had survived, sealed in its protective coating. The letter had no
 He stood holding the blank paper for a long time.
 
 The boy felt hollow. He would never know what it said, and regret swept through him.
+
+He put the photograph back into his pocket. The letter was already ruined, so he left it beside the violin and started toward the hill again.
+
+It was another two hours of walking, by his estimate, and the terrain grew rockier and more uneven. Sometimes he had to climb over lumps of protruding ground to keep going.
+
+He was about to take another break when he saw something that wasn't red.
+
+Smoke. A thin line of it rose from the ground into the vast sky, somewhere ahead of him.
+
+The boy felt a flicker of relief, but he also braced himself for something other than help.
+
+Without hurrying, he walked toward the smoke. After another hour, he could make out the top of the rise where it was coming from. A few minutes later he finally saw huts. They were built of some brown material, but they were clearly structures like old medieval human huts. Some were two stories tall, and some were wider than the others. Together they made a small town, enclosed by a fence.
+
+
