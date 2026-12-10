@@ -108,3 +108,25 @@ The boy's heart began to pound. He understood what he was watching. They were go
 He looked at the broken, empty ground around him. He thought of the hours he had already walked, and of the thirst that had been building in his throat for some time now.
 
 He waited until the wolf had passed the fence, counted ten slow breaths, and then, crouching low, he followed.
+
+The wolf walked slowly. Maybe it was to accommodate the smaller goblin, who might have flown off its back at any faster pace, or maybe it was simply tired from the hunt. The big rider said nothing, and neither did the small one.
+
+The boy kept a good distance behind them. The burning smell in the air masked every other scent, but he stayed wary of the giant wolf all the same.
+
+After another hour of walking, they came to what looked like a red pillar reaching up into the sky. Maybe it was the color of the sky, or maybe he simply hadn't noticed before, but now that he had seen the first one, he realized there were others in the backdrop of the vast landscape, much farther away in every direction.
+
+He kept following the goblins. They did not head for the pillar. They went a few lengths past it.
+
+Glug... glug... slosh.
+
+For the first time, the boy heard a sound he recognized: the gurgle of running water.
+
+A smile spread across his face.
+
+It vanished the moment he saw what it was.
+
+A wide river, deep red, the color of blood, flowing in from somewhere to the right of him. And the pillar was not a pillar at all. It was a stream of the same liquid, rising upward into the sky.
+
+The boy stood gasping. Confused and shocked, he forgot for a moment that he was following the goblins.
+
+The smaller goblin worked quickly, dipping the containers and filling them with the red liquid, while the larger one cupped his hands and took a sip himself. The wolf lowered its head and drank too, seeming to enjoy it.
