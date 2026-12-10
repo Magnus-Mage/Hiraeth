@@ -10,7 +10,7 @@ This table is the single list of chapters. The site reads it (via `tools/build.p
 | Title       | File            | Status        | Summary                                                    | Cover                         |
 |-------------|-----------------|---------------|------------------------------------------------------------|-------------------------------|
 | Absence     | 01-absence.md   | Out now       | The Prologue. | assets/the-rue-montorgueil-in-paris.jpg      |
-| Assembly    | 02-assembly.md  | Out now       | A green light moves under the water.                       | assets/airship-cliffside.jpg  |
+| Assembly    | 02-assembly.md  | Out now       | The Grotesque world to explore.                      | assets/airship-cliffside.jpg  |
 | Memory      | 03-memory.md    | New           | Grandfather Ives tells her what the light is for.          | assets/art-nouveau-street.jpg |
 | Revelation  |                 | Coming 14 Nov | Mara follows the lantern down into the drowned town.       |                               |
 | Release     |                 | Coming 28 Nov | The lantern-bearer has a name she knows.                   |                               |
