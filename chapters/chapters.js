@@ -311,7 +311,7 @@ window.HIRAETH_CHAPTERS = [
  {
   "title": "Assembly",
   "status": "Out now",
-  "line": "A green light moves under the water.",
+  "line": "The Grotesque world to explore.",
   "img": "assets/airship-cliffside.jpg",
   "blocks": [
    {
