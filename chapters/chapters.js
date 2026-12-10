@@ -413,6 +413,122 @@ window.HIRAETH_CHAPTERS = [
    {
     "t": "p",
     "text": "Without hurrying, he walked toward the smoke. After another hour, he could make out the top of the rise where it was coming from. A few minutes later he finally saw huts. They were built of some brown material, but they were clearly structures like old medieval human huts. Some were two stories tall, and some were wider than the others. Together they made a small town, enclosed by a fence."
+   },
+   {
+    "t": "p",
+    "text": "The figures inside the village were not something the boy could call human."
+   },
+   {
+    "t": "p",
+    "text": "They were short, with big bald heads, brownish skin and pointed ears. The only comparison he could make was to goblins, though perhaps a different species. He only knew goblins as small green monsters from games, armed with knives and fighting in caves."
+   },
+   {
+    "t": "p",
+    "text": "What he was seeing was similar, yet different from anything he knew. He spotted a protruding mass just outside the fence and took cover behind it to observe them."
+   },
+   {
+    "t": "p",
+    "text": "The goblins seemed to be going about everyday tasks. One was making bows and arrows, another was brushing leather, and a few stood together talking in sounds he couldn't make out."
+   },
+   {
+    "t": "p",
+    "text": "Up close, he could see that they had small teeth that jutted upward out of their mouths, like tusks."
+   },
+   {
+    "t": "p",
+    "text": "The boy didn't know what to do. He knew goblins were always portrayed as dangerous, but these were a different species from the ones he knew, and they seemed far too civilized, with huts to live in."
+   },
+   {
+    "t": "p",
+    "text": "The boy stayed where he was."
+   },
+   {
+    "t": "p",
+    "text": "He told himself it was the sensible thing. If this place had people, or things like people, they would need water and food, and they would have to get them from somewhere. Wherever they went, a stream or a spring or some forest he couldn't see from here, he wanted to know about it before he did anything else. So he pressed his back against the lump of ground and watched."
+   },
+   {
+    "t": "p",
+    "text": "Time passed. He couldn't say how much. The sun did not move, and nothing in the village changed except the small things: the scrape of the brush on leather, the tap of a hammer, a low clicking from the goblins that rose and fell like a conversation in a language made of throat and teeth."
+   },
+   {
+    "t": "p",
+    "text": "Then the ground began to shake."
+   },
+   {
+    "t": "p",
+    "text": "It was faint at first, a rhythm he felt in his spine before he heard it. Thud, thud, thud. Then came a deep huffing, and something let out a low growl that made the hair on his arms stand up."
+   },
+   {
+    "t": "p",
+    "text": "R-R-R-RUMBLE... R-R-R-RUMBLE..."
+   },
+   {
+    "t": "p",
+    "text": "A group of goblins came through the gate on the backs of wolves."
+   },
+   {
+    "t": "p",
+    "text": "They were not wolves like any the boy knew. Their fur was a dark, deep blue, almost black in the shade, and they were enormous, taller than he was even on all fours, with shoulders that rolled like boulders as they walked. Each carried a goblin on its back. These goblins were bigger than the ones in the village, broad and heavily built, with a large blade strapped across each back and a bow slung beside it."
+   },
+   {
+    "t": "p",
+    "text": "Hunters, the boy thought. He sank lower and held his breath."
+   },
+   {
+    "t": "p",
+    "text": "\"Grrah! yack La ... Poita\""
+   },
+   {
+    "t": "p",
+    "text": "The lead rider barked something sharp, and another goblin heaved a heavy load off his wolf. It landed on the packed ground with a wet slap. It was long and thick and glistening, and it still twitched."
+   },
+   {
+    "t": "p",
+    "text": "It looked like a worm, but a worm the size of a pig, pale and segmented, with a mouth at one end that opened and closed on nothing. The boy had never seen anything like it."
+   },
+   {
+    "t": "p",
+    "text": "He pressed a hand over his mouth."
+   },
+   {
+    "t": "p",
+    "text": "RAAAAHHH-H"
+   },
+   {
+    "t": "p",
+    "text": "The village erupted into noise. Clicks and grunts and a high, rattling cackle rolled across the huts, and the other goblins came crowding out. Their words were still nothing to him, just sound, but the tone needed no translation."
+   },
+   {
+    "t": "p",
+    "text": "Then a smaller goblin pushed out from between two huts, dragging a stack of large containers. They were wide and made of something dull and brown, and they swung heavily with each step, sloshing slightly. The boy realized with a jolt that they were empty, or nearly so, and that they were built to be filled."
+   },
+   {
+    "t": "p",
+    "text": "Water."
+   },
+   {
+    "t": "p",
+    "text": "One of the hunters, still mounted, leaned down and said something short and rough. The smaller goblin answered with a quick, nervous chatter."
+   },
+   {
+    "t": "p",
+    "text": "Then the hunter reached down with one thick arm, grabbed the little goblin by the back of his clothes and hauled him up behind him as easily as lifting a sack. The containers were passed up after, and the wolf turned toward the gate."
+   },
+   {
+    "t": "p",
+    "text": "It started walking outward, away from the village."
+   },
+   {
+    "t": "p",
+    "text": "The boy's heart began to pound. He understood what he was watching. They were going to fetch water for the group, and the wolf would lead him to it."
+   },
+   {
+    "t": "p",
+    "text": "He looked at the broken, empty ground around him. He thought of the hours he had already walked, and of the thirst that had been building in his throat for some time now."
+   },
+   {
+    "t": "p",
+    "text": "He waited until the wolf had passed the fence, counted ten slow breaths, and then, crouching low, he followed."
    }
   ]
  },
